@@ -1,0 +1,17 @@
+Date,Mail_Id,Product_Name,Product_Cost,City,Qty
+2026-11-01,asha@mail.com,iPhone 11,79000,Hyderabad,1
+2026-11-01,ravi@mail.com,AA Batteries,399,Pune,4
+2026-11-01,asha@mail.com,USB-C Cable,799,Hyderabad,2
+2026-11-02,neha@mail.com,ThinkPad Laptop,72000,Chennai,1
+2026-11-02,ravi@mail.com,27in Monitor,14500,Pune,1
+2026-11-02,kiran@mail.com,AA Batteries,399,Hyderabad,8
+2026-11-03,asha@mail.com,AA Batteries,399,Hyderabad,6
+2026-11-03,neha@mail.com,USB-C Cable,799,Chennai,1
+2026-11-03,dev@mail.com,iPhone 11,79000,Mumbai,1
+2026-11-03,kiran@mail.com,27in Monitor,14500,Hyderabad,2
+2026-11-04,ravi@mail.com,ThinkPad Laptop,72000,Pune,1
+2026-11-04,dev@mail.com,AA Batteries,399,Mumbai,4
+2026-11-04,asha@mail.com,27in Monitor,14500,Hyderabad,1
+2026-11-05,neha@mail.com,iPhone 11,79000,Chennai,1
+2026-11-05,kiran@mail.com,USB-C Cable,799,Hyderabad,3
+2026-11-05,ravi@mail.com,AA Batteries,399,Pune,10

@@ -1,0 +1,95 @@
+OrderID,OrderDate,Store,Category,Product,Qty,UnitPrice
+5001,2026-11-01,HYD-02,Monitors,34in Ultrawide Monitor,3,38000
+5002,2026-11-01,PUN-01,Laptops,ThinkPad Laptop,1,72000
+5003,2026-11-01,BLR-01,Monitors,34in Ultrawide Monitor,1,38000
+5004,2026-11-01,MUM-01,Monitors,27in FHD Monitor,2,14500
+5005,2026-11-02,MUM-01,Laptops,Macbook Pro Laptop,1,165000
+5006,2026-11-02,CHE-01,Phones,Galaxy S,1,69000
+5007,2026-11-02,HYD-01,Monitors,34in Ultrawide Monitor,3,38000
+5008,2026-11-03,PUN-01,Accessories,Bose Headphones,2,29900
+5009,2026-11-03,CHE-01,Phones,iPhone 11,2,79000
+5010,2026-11-03,HYD-02,Accessories,USB-C Cable,4,799
+5011,2026-11-03,CHE-01,Accessories,Bose Headphones,2,29900
+5012,2026-11-04,MUM-01,Laptops,Macbook Pro Laptop,3,165000
+5013,2026-11-04,CHE-01,Accessories,AA Batteries (4-pack),9,399
+5014,2026-11-04,MUM-01,Laptops,ThinkPad Laptop,1,72000
+5015,2026-11-04,MUM-01,Phones,iPhone 11,1,79000
+5016,2026-11-05,MUM-01,Phones,iPhone 11,1,79000
+5017,2026-11-05,HYD-02,Laptops,Macbook Pro Laptop,1,165000
+5018,2026-11-05,MUM-01,Laptops,ThinkPad Laptop,1,72000
+5019,2026-11-05,HYD-01,Phones,Google Phone,2,58000
+5020,2026-11-06,BLR-01,Phones,Google Phone,3,58000
+5021,2026-11-06,CHE-01,Laptops,ThinkPad Laptop,3,72000
+5022,2026-11-06,HYD-01,Monitors,27in FHD Monitor,2,14500
+5023,2026-11-07,HYD-01,Accessories,USB-C Cable,5,799
+5024,2026-11-07,HYD-01,Accessories,USB-C Cable,8,799
+5025,2026-11-07,CHE-01,Accessories,AA Batteries (4-pack),6,399
+5026,2026-11-07,HYD-01,Laptops,ThinkPad Laptop,3,72000
+5027,2026-11-08,BLR-01,Laptops,Macbook Pro Laptop,2,165000
+5028,2026-11-08,MUM-01,Accessories,AA Batteries (4-pack),2,399
+5029,2026-11-08,BLR-01,Monitors,34in Ultrawide Monitor,1,38000
+5030,2026-11-09,MUM-01,Laptops,ThinkPad Laptop,1,72000
+5031,2026-11-09,PUN-01,Laptops,Macbook Pro Laptop,2,165000
+5032,2026-11-09,,Phones,iPhone 11,3,79000
+5033,2026-11-10,BLR-01,Accessories,AA Batteries (4-pack),7,399
+5034,2026-11-10,HYD-02,Accessories,AA Batteries (4-pack),2,399
+5035,2026-11-11,CHE-01,Laptops,Macbook Pro Laptop,1,165000
+5036,2026-11-11,MUM-01,Phones,iPhone 11,1,79000
+5037,2026-11-11,CHE-01,Laptops,ThinkPad Laptop,2,72000
+5038,2026-11-12,BLR-01,Phones,Google Phone,2,58000
+5039,2026-11-12,PUN-01,Accessories,Bose Headphones,2,29900
+5040,2026-11-13,PUN-01,Monitors,34in Ultrawide Monitor,2,38000
+5041,2026-11-13,,Monitors,27in FHD Monitor,1,14500
+5042,2026-11-14,MUM-01,Laptops,Macbook Pro Laptop,3,165000
+5043,2026-11-14,MUM-01,Monitors,34in Ultrawide Monitor,3,38000
+5044,2026-11-14,BLR-01,Monitors,34in Ultrawide Monitor,1,38000
+5045,2026-11-14,HYD-02,Accessories,AA Batteries (4-pack),7,399
+5046,2026-11-15,,Monitors,34in Ultrawide Monitor,2,38000
+5047,2026-11-15,MUM-01,Phones,iPhone 11,3,79000
+5048,2026-11-15,MUM-01,Monitors,27in FHD Monitor,1,14500
+5049,2026-11-15,CHE-01,Phones,Galaxy S,2,69000
+5050,2026-11-16,MUM-01,Phones,Galaxy S,3,69000
+5051,2026-11-16,HYD-02,Accessories,Bose Headphones,2,29900
+5052,2026-11-16,MUM-01,Monitors,34in Ultrawide Monitor,2,38000
+5053,2026-11-17,HYD-01,Accessories,AA Batteries (4-pack),7,399
+5054,2026-11-17,CHE-01,Monitors,27in FHD Monitor,1,14500
+5055,2026-11-17,HYD-01,Laptops,Macbook Pro Laptop,2,165000
+5056,2026-11-17,HYD-01,Monitors,34in Ultrawide Monitor,3,38000
+5057,2026-11-18,HYD-01,Laptops,Macbook Pro Laptop,1,165000
+5058,2026-11-18,BLR-01,Phones,Google Phone,2,58000
+5059,2026-11-18,CHE-01,Phones,Google Phone,3,58000
+5060,2026-11-19,BLR-01,Laptops,ThinkPad Laptop,3,72000
+5061,2026-11-19,PUN-01,Laptops,Macbook Pro Laptop,3,165000
+5062,2026-11-19,PUN-01,Laptops,Macbook Pro Laptop,2,165000
+5063,2026-11-20,PUN-01,Phones,Galaxy S,1,69000
+5064,2026-11-20,BLR-01,Monitors,34in Ultrawide Monitor,1,38000
+5065,2026-11-21,PUN-01,Accessories,USB-C Cable,7,799
+5066,2026-11-21,HYD-01,Phones,Google Phone,1,58000
+5067,2026-11-21,MUM-01,Laptops,Macbook Pro Laptop,1,165000
+5068,2026-11-21,MUM-01,Accessories,Bose Headphones,2,29900
+5069,2026-11-22,CHE-01,Monitors,27in FHD Monitor,3,14500
+5070,2026-11-22,HYD-02,Monitors,27in FHD Monitor,1,14500
+5071,2026-11-22,PUN-01,Accessories,USB-C Cable,6,799
+5072,2026-11-22,CHE-01,Accessories,USB-C Cable,5,799
+5073,2026-11-23,HYD-01,Laptops,ThinkPad Laptop,2,72000
+5074,2026-11-23,HYD-02,Laptops,ThinkPad Laptop,2,72000
+5075,2026-11-23,BLR-01,Laptops,ThinkPad Laptop,3,72000
+5076,2026-11-23,CHE-01,Phones,Google Phone,3,58000
+5077,2026-11-24,HYD-01,Monitors,34in Ultrawide Monitor,1,38000
+5078,2026-11-24,HYD-02,Laptops,Macbook Pro Laptop,3,165000
+5079,2026-11-24,HYD-01,Monitors,34in Ultrawide Monitor,2,38000
+5080,2026-11-25,BLR-01,Laptops,ThinkPad Laptop,2,72000
+5081,2026-11-25,CHE-01,Monitors,34in Ultrawide Monitor,3,38000
+5082,2026-11-26,CHE-01,Phones,Google Phone,1,58000
+5083,2026-11-26,CHE-01,Monitors,34in Ultrawide Monitor,2,38000
+5084,2026-11-27,,Laptops,Macbook Pro Laptop,3,165000
+5085,2026-11-27,BLR-01,Phones,Galaxy S,1,69000
+5086,2026-11-28,HYD-02,Phones,Galaxy S,1,69000
+5087,2026-11-28,,Laptops,ThinkPad Laptop,3,72000
+5088,2026-11-28,PUN-01,Monitors,34in Ultrawide Monitor,1,38000
+5089,2026-11-29,HYD-01,Monitors,27in FHD Monitor,3,14500
+5090,2026-11-29,PUN-01,Accessories,AA Batteries (4-pack),9,399
+5091,2026-11-29,HYD-02,Laptops,Macbook Pro Laptop,3,165000
+5092,2026-11-30,CHE-01,Monitors,27in FHD Monitor,3,14500
+5093,2026-11-30,BLR-01,Laptops,ThinkPad Laptop,2,72000
+5094,2026-11-30,MUM-01,Accessories,AA Batteries (4-pack),9,399

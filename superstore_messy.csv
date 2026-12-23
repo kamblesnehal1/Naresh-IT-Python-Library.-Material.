@@ -1,0 +1,616 @@
+row_id,order_id,order_date,ship_mode,customer_name,segment,city,state,region,category,sub_category,sales,quantity,discount,profit
+26,CA-2016-121755,2016-01-16,Second Class,Eric Hoffmann,Consumer,Los Angeles,California,West,Office Supplies,Binders,11.65,2,0.2,4.22
+26,CA-2016-121755,2016-01-16,Second Class,Eric Hoffmann,Consumer,Los Angeles,California,West,Office Supplies,Binders,11.65,2,0.2,4.22
+48,CA-2016-169194,2016-06-20,Standard Class,Lena Hernandez,Consumer,Dover,Delaware,East,Technology,Accessories,45.0,3,0.0,4.95
+58,CA-2016-111682,2016-06-17,First Class,Ted Butterfield,Consumer,Troy,New York,East,Furniture,Chairs,319.41,5,0.1,7.1
+75,US-2015-134026,2015-04-26,Standard Class,Joel Eaton,Consumer,Memphis,Tennessee,South,Office Supplies,Storage,72.78,1,0.2,-18.2
+78,US-2017-118038,2017-12-09,First Class,Ken Brennan,Corporate,Houston,Texas,CENTRAL,Office Supplies,Storage,27.24,3,0.2,2.72
+94,CA-2015-149587,2015-01-31,Second Class,Karl Braun,Consumer,Minneapolis,Minnesota,Central,Furniture,Furnishings,53.34,3,0.0,16.54
+101,CA-2016-158568,2016-08-29,Standard Class,Rick Bensley,Home Office,Chicago,Illinois,Central,Technology,Accessories,95.98,3,0.2,-10.8
+104,US-2015-156867,2015-11-13,Standard Class,Lena Cacioppo,Consumer,Aurora,Colorado,West,Technology,Accessories,238.9,6,0.2,-26.88
+129,US-2016-125969,2016-11-06,Second Class,Lindsay Shagiari,Home Office,Los Angeles,California,West,Furniture,Chairs,81.42,2,,-9.16
+131,US-2017-164147,2017-02-02,First Class,Dorothy Wardle,Corporate,Columbus,Ohio,East,Technology,Phones,59.97,5,0.4,-11.99
+168,CA-2014-139892,2014-09-08,,Becky Martin,Consumer,San Antonio,Texas,CENTRAL,Furniture,Chairs,1740.06,9,0.3,-24.86
+173,CA-2014-118962,2014-08-05,Standard Class,Chad Sievert,Consumer,Los Angeles,California,West,Office Supplies,Paper,110.96,2,0.0,53.26
+229,US-2015-145436,2015-02-28,Standard Class,Valerie Dominguez,Consumer,,Tennessee,SOUTH,Furniture,Chairs,161.57,2,0.2,-28.27
+234,US-2017-100930,2017-04-07,Standard Class,Christopher Schild,Home Office,Tampa,Florida,South,Office Supplies,Binders,5.33,2,0.7,-3.55
+253,CA-2016-146941,2016-12-10,First Class,Delfina Latchford,Consumer,New York City,New York,East,Office Supplies,Storage,80.58,6,0.0,22.56
+255,US-2015-159982,2015-11-28,Standard Class,Dan Reichenbach,Corporate,Chicago,Illinois,CENTRAL,Furniture,Furnishings,12.13,9,0.6,-8.49
+306,CA-2014-130960,2014-12-30,Standard Class,Ken Brennan,Corporate,Taylor,Michigan,Central,Office Supplies,Art,,3,0.0,2.85
+337,CA-2015-137946,2015-09-01,Second Class,Doug Bickford,Consumer,Los Angeles,California,West,Office Supplies,Binders,14.37,4,0.2,4.49
+354,CA-2016-129714,2016-09-01,First Class,Adam Bellavance,Home Office,New York City,New York,East,Office Supplies,Binders,4355.17,4,0.2,1415.43
+365,CA-2017-144904,2017-09-25,Standard Class,Katrina Willman,Consumer,New York City,New York,East,Furniture,Furnishings,47.12,8,0.0,20.73
+404,CA-2014-155208,2014-04-16,Standard Class,Stephanie Phelps,Corporate,,North Carolina,South,Office Supplies,Art,39.07,6,0.2,9.77
+416,CA-2017-142636,2017-11-03,Standard Class,Kimberly Carter,Corporate,Seattle,Washington,West,Furniture,Chairs,307.14,4,0.2,26.87
+432,US-2016-123750,2016-04-15,Standard Class,Ross Baird,Home Office,Gastonia,North Carolina,South,Technology,Accessories,291.96,5,0.2,54.74
+448,CA-2016-166674,2016-04-01,Second Class,Raymond Buch,Consumer,Auburn,New York,East,Office Supplies,Art,59.52,3,0.0,15.48
+476,CA-2014-144666,2014-11-09,Second Class,Jeremy Pistek,Consumer,San Francisco,California,West,Office Supplies,Paper,62.65,7,0.0,28.82
+485,CA-2017-140963,2017-06-10,First Class,Michelle Tran,Home Office,Los Angeles,California,West,Office Supplies,Labels,29.6,2,0.0,14.8
+542,CA-2016-136924,2016-07-14,First Class,Erin Smith,Corporate,Tucson,Arizona,West,Technology,Phones,380.86,8,0.2,38.09
+544,CA-2014-103849,2014-05-11,Standard Class,Paul Gonzalez,Consumer,Fort Worth,Texas,Central,Technology,Accessories,58.11,2,0.2,7.26
+608,US-2014-105767,2014-05-23,Standard Class,Andrew Roberts,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Binders,3.28,2,0.7,-2.63
+650,CA-2016-160745,2016-12-11,Second Class,Anthony Rawles,Corporate,Vancouver,Washington,West,Technology,Phones,302.38,3,0.2,22.68
+656,CA-2016-137239,2016-08-22,Standard Class,Craig Reiter,Consumer,Columbus,Ohio,East,Office Supplies,Binders,3.32,2,0.7,-2.65
+658,US-2016-156097,2016-09-19,Same Day,Eugene Hildebrand,Home Office,Aurora,Illinois,Central,Furniture,Chairs,701.37,2,0.3,-50.1
+663,CA-2015-146563,2015-08-24,Standard Class,Cassandra Brandow,Consumer,Arlington,Texas,Central,Office Supplies,Binders,2.72,3,0.8,-4.22
+678,US-2017-119438,2017-03-18,Standard Class,Carol Darley,Consumer,Tyler,Texas,Central,Technology,Accessories,27.82,3,0.2,4.52
+691,US-2014-117135,2014-06-21,Second Class,Naresj Patel,Consumer,Waynesboro,Virginia,South,Technology,Phones,284.82,1,0.0,74.05
+720,CA-2014-104472,2014-06-02,Standard Class,Christine Kargatis,Home Office,Orem,Utah,West,Furniture,Furnishings,73.32,6,0.0,22.0
+720,CA-2014-104472,2014-06-02,Standard Class,Christine Kargatis,Home Office,Orem,Utah,West,Furniture,Furnishings,73.32,6,0.0,22.0
+723,CA-2016-142335,2016-12-15,Standard Class,Michael Paige,Corporate,Detroit,Michigan,CENTRAL,Office Supplies,Storage,296.37,3,0.0,80.02
+725,CA-2016-114713,2016-07-07,Standard Class,Steve Chapman,Corporate,Hialeah,Florida,South,Office Supplies,Supplies,45.58,7,0.2,5.13
+732,US-2016-150861,2016-12-03,First Class,Emily Grady,Consumer,Oceanside,New York,East,Office Supplies,Labels,6.3,2,0.0,3.02
+747,CA-2014-124429,2014-05-27,Same Day,Maya Herman,Corporate,San Diego,California,West,Furniture,Tables,567.12,10,0.2,-28.36
+752,CA-2017-126074,2017-10-02,Standard Class,Roland Fjeld,Consumer,Trenton,Michigan,Central,Office Supplies,Art,56.98,7,0.0,22.79
+763,CA-2015-114923,2015-02-08,Standard Class,Lisa Hazard,Consumer,Columbus,Ohio,East,Technology,Phones,,3,0.4,-27.0
+766,CA-2014-162775,2014-01-13,Second Class,Chris Selesnick,Corporate,Bossier City,Louisiana,South,Technology,Accessories,646.74,6,0.0,258.7
+770,CA-2016-157245,2016-05-19,Standard Class,Laurel Elliston,Consumer,,Virginia,South,Furniture,Chairs,641.96,2,0.0,179.75
+790,CA-2015-115938,2015-06-26,Standard Class,Sue Ann Reed,Consumer,Richmond,Virginia,South,Office Supplies,Storage,15.42,1,0.0,4.16
+802,CA-2017-105809,2017-02-20,First Class,Helen Wasserman,Corporate,San Diego,California,West,Technology,Phones,215.97,2,0.2,18.9
+815,CA-2017-143686,2017-05-14,Same Day,Pauline Johnson,Consumer,Santa Ana,California,West,Technology,Accessories,1399.93,7,0.0,601.97
+843,CA-2016-161669,2016-11-07,First Class,Eudokia Martin, Corporate ,Los Angeles,California,West,Office Supplies,Binders,37.44,4,0.2,11.7
+847,CA-2015-114300,2015-10-13,Standard Class,Art Foster,Consumer,Louisville,Kentucky,South,Technology,Phones,83.72,7,0.0,23.44
+852,CA-2016-152534,2016-06-20,Second Class,Dave Poirier,Corporate,Salinas,California,West,Office Supplies,Paper,38.88,6,,18.66
+894,CA-2017-133256,2017-06-26,First Class,Tracy Hopkins,Home Office,Detroit,Michigan,Central,Technology,Phones,543.92,8,0.0,135.98
+906,CA-2016-130477,2016-04-08,Standard Class,Logan Currie,Consumer,Los Angeles,California,West,Office Supplies,Paper,12.96,2,0.0,6.22
+922,CA-2015-111164,2015-04-11,Standard Class,Sanjit Engle,Consumer,New York City,New York,East,Technology,Accessories,85.14,3,0.0,34.91
+929,CA-2015-115091,2015-10-05,Standard Class,Joel Jenkins,Home Office,Springfield,Virginia,South,Office Supplies,Appliances,28.84,2,0.0,9.52
+970,CA-2017-135279,2017-04-09,First Class,Bryan Spruell,Home Office,New York City,New York,East,Office Supplies,Storage,501.81,3,0.0,0.0
+971,CA-2014-115791,2014-01-16,Second Class,Delfina Latchford,Consumer,Philadelphia,Pennsylvania,EAST,Furniture,Furnishings,127.1,6,0.2,28.6
+973,CA-2014-115791,2014-01-16,Second Class,Delfina Latchford,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Binders,18.59,2,0.7,-13.63
+974,CA-2014-115791,2014-01-16,Second Class,Delfina Latchford,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Labels,30.07,3,0.2,10.15
+994,CA-2016-105585,2016-08-26,First Class,Roland Fjeld,Consumer,San Jose,California,West,Office Supplies,Paper,154.9,5,0.0,69.71
+1040,CA-2017-121818,2017-11-20,First Class,Jennifer Halladay,Consumer,Burlington,North Carolina,South,Office Supplies,Art,28.73,3,0.2,1.8
+1042,CA-2016-102981,2016-09-06,Second Class,Mary O'Rourke,Consumer,New York City,New York,East,Technology,Accessories,31.86,2,0.0,11.15
+1046,CA-2017-152702,2017-10-12,Standard Class,Steve Nguyen,Home Office,Rockford,Illinois,Central,Furniture,Chairs,254.6,14,0.3,-18.19
+1047,CA-2016-169103,2016-03-08,Standard Class,Zuschuss Carroll,Consumer,Miami,Florida,South,Technology,Phones,1363.96,5,0.2,85.25
+1060,CA-2016-105284,2016-11-24,Standard Class,Matthew Grinstein,Home Office,Philadelphia,Pennsylvania,East,Office Supplies,Fasteners,4.42,3,0.2,1.6
+1070,US-2015-150161,2015-07-25,Standard Class,Ross Baird,Home Office,Philadelphia,Pennsylvania,East,Office Supplies,Binders,25.18,4,0.7,-18.46
+1088,CA-2016-166163,2016-08-15,Second Class,Craig Yedwab,Corporate,Oakland,California,West,Technology,Phones,71.98,3,0.2,7.2
+1092,CA-2015-143490,2015-12-06,Standard Class,Naresj Patel,Consumer,San Diego,California,West,Office Supplies,Art,120.15,9,0.0,33.64
+1159,CA-2016-149314,2016-07-02,Second Class,George Bell,Corporate,Los Angeles,California,West,Furniture,Chairs,195.18,1,0.2,19.52
+1161,CA-2017-147039,2017-06-29,Standard Class,Alex Avila,Consumer,Minneapolis,Minnesota,Central,Office Supplies,Binders,11.54,2,0.0,5.77
+1186,CA-2014-127131,2014-11-24,Standard Class,Harold Ryan,Corporate,Seattle,Washington,West,Office Supplies,Storage,485.88,6,0.0,9.72
+1189,CA-2017-117212,2017-02-26,Second Class,Bradley Talbott,Home Office,Los Angeles,California,West,Office Supplies,Appliances,81.92,4,0.0,22.12
+1194,US-2015-130519,2015-09-15,Same Day,Nat Gilpin,Corporate,Coral Springs,Florida,South,Office Supplies,Paper,15.55,3,0.2,5.44
+1199,CA-2016-130946,2016-04-08,Standard Class,Zuschuss Carroll,Consumer,Houston,Texas,Central,Furniture,Chairs,95.98,4,0.3,-4.11
+1259,US-2016-168620,2016-12-24,Second Class,Ross Baird,Home Office,Charlotte,North Carolina,SOUTH,Office Supplies,Storage,540.05,3,0.2,-47.25
+1264,CA-2016-155992,2016-10-01,First Class,Chris Cortes,Consumer,La Porte,Indiana,Central,Technology,Phones,,2,0.0,18.87
+1296,CA-2015-138898,2015-05-25,Standard Class,Justin Hirsh,Consumer,Pueblo,Colorado,West,Office Supplies,Appliances,845.73,13,0.2,84.57
+1323,CA-2017-121804,2017-03-03,Standard Class,Liz Preis,Consumer,Murray,Kentucky,South,Office Supplies,Appliances,,5,,19.66
+1375,CA-2015-120362,2015-09-14,Standard Class,Christina Anderson,Consumer,Provo,Utah,West,Furniture,Tables,,5,0.0,118.66
+1381,CA-2014-126361,2014-08-04,Second Class,Valerie Dominguez,Consumer,Pleasant Grove,Utah,West,Office Supplies,Binders,13.18,1,0.2,4.78
+1384,US-2016-108504,2016-02-05,Same Day,Paul Prost,Home Office,Smyrna,Georgia,South,Office Supplies,Paper,348.84,9,0.0,170.93
+1402,CA-2016-159212,2016-11-01,Standard Class,Katherine Murray,Home Office,Salem,Virginia,South,Office Supplies,Envelopes,251.79,3,0.0,118.34
+1418,CA-2015-126697,2015-09-21,First Class,Stuart Van,Corporate,Houston,Texas,Central,Technology,Accessories,151.2,3,0.2,32.13
+1432,CA-2014-120768,2014-12-19,Second Class,Irene Maddox,Consumer,Florence,Alabama,SOUTH,Office Supplies,Binders,152.76,6,0.0,74.85
+1447,CA-2017-102337,2017-06-13,First Class,Shirley Daniels,Home Office,Chicago,Illinois,Central,Furniture,Chairs,470.3,7,0.3,-87.34
+1451,US-2015-160150,2015-07-19,First Class,Thais Sissman,Consumer,Phoenix,Arizona,West,Office Supplies,Binders,2.03,1,0.7,-1.35
+1456,CA-2017-148474,2017-06-12,Standard Class,Maria Etezadi,Home Office,Columbus,Georgia,South,Office Supplies,Binders,91.2,3,0.0,41.95
+1491,CA-2017-151911,2017-04-30,Second Class,Dionis Lloyd,Corporate,New York City,New York,East,Office Supplies,Envelopes,,4,0.0,28.33
+1501,CA-2017-130386,2017-11-12,Standard Class,Nathan Gelder,Consumer,Austin,Texas,Central,Office Supplies,Paper,,9,0.2,69.71
+1509,CA-2017-108294,2017-12-10,Same Day,Lindsay Shagiari,Home Office,Omaha,Nebraska,Central,Office Supplies,Binders,34.5,3,0.0,15.53
+1515,CA-2017-112809,2017-08-18,Standard Class,Russell Applegate, Consumer ,Dallas,Texas,Central,Office Supplies,Binders,6.74,4,0.8,-11.46
+1543,CA-2014-166884,2014-03-11,Second Class,Chloris Kastensmidt,Consumer,Columbus,Ohio,East,Office Supplies,Fasteners,10.46,6,0.2,1.7
+1559,CA-2015-112116,2015-03-16,Second Class,Jeremy Ellison,Consumer,Seattle,Washington,West,Furniture,Tables,171.96,2,0.0,44.71
+1560,CA-2016-126809,2016-04-09,Standard Class,Edward Becker,Corporate,Seattle,Washington,West,Office Supplies,Binders,35.35,9,0.2,12.82
+1579,CA-2016-102456,2016-02-27,First Class,Dan Lawera,Consumer,New York City,New York,East,Office Supplies,Appliances,170.88,3,0.0,49.56
+1620,US-2016-118780,2016-09-10,Second Class,Parhena Norris,Home Office,New York City,New York,East,Office Supplies,Paper,6.69,1,0.0,3.08
+1633,CA-2016-106530,2016-05-08,Same Day,Clay Ludtke,Consumer,Cleveland,Ohio,East,Office Supplies,Paper,10.37,2,0.2,3.63
+1633,CA-2016-106530,2016-05-08,Same Day,Clay Ludtke,Consumer,Cleveland,Ohio,East,Office Supplies,Paper,10.37,2,0.2,3.63
+1635,CA-2016-106530,2016-05-08,Same Day,Clay Ludtke,Consumer,Cleveland,Ohio,East,Technology,Accessories,58.11,2,0.2,7.26
+1644,CA-2015-111829,2015-03-19,First Class,Fred Hopkins,Corporate,Seattle,Washington,West,Office Supplies,Storage,1247.64,3,0.0,349.34
+1680,CA-2014-122882,2014-09-07,Standard Class,Sean Braxton, Corporate ,Philadelphia,Pennsylvania,East,Technology,Phones,32.38,3,0.4,4.32
+1688,CA-2017-143798,2017-12-10,First Class,Anthony Witt,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Paper,10.37,2,0.2,3.63
+1710,CA-2017-123491,2017-10-30,Standard Class,Jamie Kunitz,Consumer,San Francisco,California,West,Furniture,Chairs,71.99,1,0.2,-0.9
+1713,CA-2015-145401,2015-01-30,Standard Class,Jeremy Pistek,Consumer,Houston,Texas,Central,Office Supplies,Paper,14.3,6,0.2,5.01
+1717,CA-2016-169943,2016-05-19,Standard Class,Bradley Nguyen,Consumer,New York City,New York,East,Office Supplies,Appliances,242.9,5,0.0,70.44
+1719,CA-2016-169943,2016-05-19,Standard Class,Bradley Nguyen,Consumer,New York City,New York,East,Furniture,Furnishings,35.92,4,0.0,15.09
+1735,CA-2017-101483,2017-07-29,Second Class,Anna Gayman,Consumer,Jacksonville,North Carolina,South,Office Supplies,Appliances,34.85,2,0.2,6.53
+1745,CA-2017-152807,2017-10-30,Standard Class,Mick Crebagga, Consumer ,Philadelphia,Pennsylvania,East,Technology,Accessories,442.4,7,0.2,-55.3
+1755,CA-2017-116715,2017-12-02,First Class,Victoria Wilson,Corporate,San Francisco,California,West,Office Supplies,Paper,8.56,2,0.0,3.85
+1821,CA-2016-168956,2016-02-16,Standard Class,Erin Ashbrook,Corporate,Chicago,Illinois,Central,Office Supplies,Appliances,92.06,6,0.8,-225.56
+1849,CA-2017-128370,2017-09-10,Same Day,Frank Hawley,Corporate,Los Angeles,California,West,Office Supplies,Binders,7.18,2,0.2,2.25
+1896,CA-2015-109197,2015-12-31,Standard Class,Jas O'Carroll,Consumer,Missoula,Montana,West,Office Supplies,Binders,487.98,2,0.2,152.5
+1933,CA-2017-161200,2017-08-06,Second Class,Seth Vernon,Consumer,Lafayette,Louisiana,South,Furniture,Bookcases,145.74,3,0.0,23.32
+1939,CA-2016-112109,2016-07-08,Standard Class,Joe Elijah,Consumer,Broomfield,Colorado,West,Office Supplies,Storage,33.49,7,0.2,-1.26
+1948,CA-2017-157987,2017-09-02,Standard Class,Ann Chong,Corporate,New York City,New York,EAST,Furniture,Furnishings,11.54,2,0.0,3.46
+1966,CA-2017-110905,2017-09-10,Second Class,Robert Waldorf,Consumer,,Missouri,CENTRAL,Office Supplies,Appliances,24.18,2,0.0,7.25
+1982,CA-2015-119592,2015-12-14,Second Class,Muhammed MacIntyre,Corporate,Columbus,Georgia,South,Office Supplies,Binders,3.76,2,0.0,1.8
+1989,CA-2015-127509,2015-11-09,Standard Class,Adam Shillingsburg,Consumer,Springfield,Missouri,Central,Furniture,Tables,1024.38,7,0.0,215.12
+2002,CA-2017-166128,2017-04-11,Standard Class,Luke Weiss,Consumer,Pasadena,California,West,Office Supplies,Art,41.86,7,0.0,14.23
+2013,CA-2015-155761,2015-12-11,Same Day,Stuart Calhoun,Consumer,Houston,Texas,Central,Office Supplies,Storage,46.34,3,0.2,4.63
+2036,CA-2017-162481,2017-09-25,Standard Class,Carol Triggs,Consumer,Rochester,Minnesota,Central,Furniture,Chairs,269.97,3,0.0,51.29
+2039,CA-2015-122287,2015-06-18,Standard Class,Skye Norling,Home Office,Peoria,Arizona,West,Office Supplies,Paper,11.95,3,0.2,4.33
+2131,US-2014-114188,2014-05-20,Second Class,Randy Ferguson,Corporate,Dover,New Hampshire,East,Office Supplies,Art,38.52,9,0.0,11.94
+2146,US-2016-152051,2016-06-25,Standard Class,Theresa Swint,Corporate,York,Pennsylvania,East,Furniture,Chairs,422.06,3,0.3,-18.09
+2148,US-2016-152051,2016-06-25,Standard Class,Theresa Swint,Corporate,York,Pennsylvania,East,Office Supplies,Storage,254.35,6,0.2,-50.87
+2162,CA-2016-101938,2016-01-07,Standard Class,Dianna Wilson,Home Office,Oakland,California,West,Office Supplies,Art,34.58,1,0.0,10.03
+2164,CA-2016-154018,2016-10-13,Standard Class,Helen Andreada,Consumer,Laredo,Texas,Central,Technology,Accessories,191.98,3,0.2,24.0
+2165,CA-2016-154018,2016-10-13,Standard Class,Helen Andreada,Consumer,Laredo,Texas,Central,Office Supplies,Paper,8.29,2,0.2,3.0
+2194,CA-2016-128412,2016-12-10,Standard Class,Arthur Prichep,Consumer,Seattle,Washington,West,Office Supplies,Paper,123.92,4,0.0,55.76
+2222,CA-2015-131884,2015-12-06,Same Day,Dennis Kane,Consumer,Marion,Ohio,East,Technology,Phones,485.94,2,0.4,-89.09
+2226,CA-2016-106383,2016-03-19,Second Class,Bobby Trafton,Consumer,Littleton,Colorado,West,Furniture,Bookcases,72.29,1,0.7,-98.8
+2226,CA-2016-106383,2016-03-19,Second Class,Bobby Trafton,Consumer,Littleton,Colorado,West,Furniture,Bookcases,72.29,1,0.7,-98.8
+2232,CA-2017-157091,2017-06-26,Standard Class,Denny Blanton,Consumer,La Porte,Indiana,Central,Furniture,Furnishings,526.45,5,0.0,31.59
+2268,CA-2017-137470,2017-09-17,Same Day,Tom Prescott,Consumer,Seattle,Washington,West,Office Supplies,Paper,12.96,2,0.0,6.35
+2289,CA-2017-143343,2017-06-10,First Class,Ben Wallace,Consumer,Los Angeles,California,West,Office Supplies,Art,16.4,5,0.0,4.76
+2294,CA-2015-130995,2015-11-01,Standard Class,Quincy Jones,Corporate,New York City,New York,East,Technology,Phones,4.95,1,0.0,1.34
+2333,CA-2017-169285,2017-03-21,Standard Class,Robert Waldorf,Consumer,Lafayette,Indiana,Central,Office Supplies,Paper,277.4,5,0.0,133.15
+2360,US-2014-148838,2014-03-17,Standard Class,Christine Phan,Corporate,New York City,New York,East,Furniture,Tables,613.91,3,0.4,-122.78
+2367,CA-2014-102295,2014-11-24,Second Class,Erica Hackney,Consumer,Sacramento,California,West,Furniture,Chairs,120.71,1,0.2,-18.11
+2383,US-2017-117534,2017-03-25,First Class,Christina VanderZanden,Consumer,Fresno,California,West,Office Supplies,Appliances,176.04,4,0.0,45.77
+2409,CA-2017-144589,2017-01-20,Standard Class,Tamara Manning,Consumer,San Francisco,California,West,Technology,Phones,359.98,3,0.2,130.49
+2426,US-2017-147669,2017-12-25,Standard Class,Susan Vittorini,Consumer,Fairfield,Ohio,East,Furniture,Tables,273.06,2,,-104.67
+2433,CA-2014-148586,2014-03-25,Standard Class,Annie Zypern,Consumer,New York City,New York,East,Furniture,Chairs,366.79,7,0.1,65.21
+2435,CA-2015-154746,2015-11-14,First Class,Patrick Jones,Corporate,Springfield,Virginia,South,Office Supplies,Envelopes,33.96,2,0.0,16.98
+2447,CA-2015-100573,2015-09-25,Standard Class,Anne McFarland,Consumer,Los Angeles,California,West,Office Supplies,Envelopes,17.48,2,0.0,8.22
+2473,US-2016-135923,2016-01-22,Standard Class,Carlos Meador, Consumer ,Fayetteville,North Carolina,South,Office Supplies,Appliances,64.86,4,0.2,6.49
+2525,CA-2015-124541,2015-04-06,Standard Class,Thomas Thornton,Consumer,Houston,Texas,Central,Office Supplies,Art,42.05,9,0.2,5.26
+2525,CA-2015-124541,2015-04-06,Standard Class,Thomas Thornton,Consumer,Houston,Texas,Central,Office Supplies,Art,42.05,9,0.2,5.26
+2551,US-2015-128090,2015-08-16,Standard Class,John Murray,Consumer,Phoenix,Arizona,West,Office Supplies,Labels,5.04,2,0.2,1.76
+2568,CA-2017-123967,2017-11-01,Second Class,Sarah Foster,Consumer,Bellingham,Washington,West,Furniture,Tables,2665.62,9,0.0,239.91
+2589,CA-2016-137729,2016-05-05,Standard Class,Barry Franz,Home Office,Los Angeles,California,West,Office Supplies,Storage,5.98,1,0.0,1.02
+2593,CA-2017-128300,2017-11-24,Second Class,Roland Schwarz,Corporate,Summerville,South Carolina,South,Technology,Phones,79.1,2,0.0,39.55
+2604,CA-2016-165848,2016-06-04,Same Day,Edward Nazzal,Consumer,New York City,New York,East,Furniture,Bookcases,136.78,1,0.2,5.13
+2605,CA-2016-165848,2016-06-04,Same Day,Edward Nazzal,Consumer,New York City,New York,East,Furniture,Furnishings,61.12,4,0.0,20.78
+2648,CA-2014-131002,2014-09-07,Second Class,Tom Boeckenhauer,Consumer,Tulsa,Oklahoma,Central,Office Supplies,Paper,12.96,2,0.0,6.22
+2674,CA-2014-126403,2014-09-09,Second Class,Rick Reed,Corporate,Lowell,Massachusetts,East,Office Supplies,Storage,1325.85,5,0.0,238.65
+2686,CA-2016-133123,2016-09-06,Standard Class,Karl Braun,Consumer,Thomasville,North Carolina,South,Office Supplies,Envelopes,95.95,3,0.2,29.99
+2730,CA-2017-104801,2017-02-13,Standard Class,Fred Harton,Consumer,Seattle,Washington,West,Office Supplies,Art,6.63,3,0.0,1.79
+2735,CA-2015-129770,2015-02-21,Second Class,Joe Elijah,Consumer,Las Cruces,New Mexico,West,Office Supplies,Paper,49.12,4,0.0,23.09
+2736,CA-2015-115798,2015-11-13,Standard Class,Ken Lonsdale,Consumer,Newark,Delaware,East,Technology,Phones,377.97,3,0.0,94.49
+2762,CA-2017-126536,2017-10-12,First Class,Neil Knudson,Home Office,San Francisco,California,West,Technology,Accessories,0.99,1,0.0,0.44
+2771,US-2015-122140,2015-04-02,Standard Class,Michael Oakman,Consumer,Dallas,Texas,Central,Technology,Accessories,47.98,3,0.2,1.8
+2785,CA-2016-116974,2016-10-09,Standard Class,Michael Paige,Corporate,Troy,Ohio,East,Technology,Phones,23.98,4,0.4,-15.58
+2794,CA-2014-154599,2014-04-12,Standard Class,Kean Nguyen,Corporate,Redondo Beach,California,West,Technology,Phones,1075.09,14,0.2,94.07
+2803,CA-2017-143329,2017-11-03,Standard Class,Denise Leinenbach,Consumer,Las Cruces,New Mexico,West,Furniture,Furnishings,41.37,3,0.0,17.38
+2834,CA-2017-134649,2017-01-26,Second Class,Carol Adams,Corporate,Hoover,Alabama,South,Office Supplies,Art,15.47,7,0.0,4.18
+2882,CA-2016-102932,2016-09-19,Second Class,Shirley Daniels,Home Office,Orange,New Jersey,East,Office Supplies,Supplies,27.93,3,0.0,8.1
+2888,CA-2017-102099,2017-12-18,First Class,Emily Phan,Consumer,Los Angeles,California,West,Office Supplies,Paper,12.96,2,0.0,6.22
+2889,CA-2017-102099,2017-12-18,First Class,Emily Phan,Consumer,Los Angeles,California,West,Office Supplies,Paper,32.4,5,0.0,15.55
+2900,CA-2015-166464,2015-09-12,Standard Class,Paul Gonzalez,Consumer,New York City,New York,East,Technology,Copiers,479.98,2,,60.0
+2906,CA-2014-127586,2014-09-26,Standard Class,Christopher Schild,Home Office,Seattle,Washington,West,Office Supplies,Storage,310.12,2,0.0,80.63
+2957,CA-2017-123638,2017-06-27,Standard Class,Michelle Arnett,Home Office,Watertown,New York,East,Furniture,Chairs,191.65,3,0.1,31.94
+2995,CA-2016-112893,2016-09-09,Second Class,Annie Thurman,Consumer,Stockton,California,West,Office Supplies,Binders,55.36,4,0.2,18.68
+2999,CA-2014-138317,2014-06-21,Standard Class,Natalie Webber, Consumer ,Philadelphia,Pennsylvania,East,Technology,Accessories,95.97,4,0.2,28.79
+3004,CA-2017-104381,2017-12-16,Standard Class,Ross DeVincentis,Home Office,Rochester,New York,East,Office Supplies,Binders,33.38,4,0.2,10.43
+3011,CA-2017-134845,2017-04-17,Standard Class,Sharelle Roach,Home Office,Louisville,Colorado,West,Office Supplies,Binders,12.03,5,0.7,-9.22
+3053,US-2017-148054,2017-10-06,Standard Class,Nick Zandusky,Home Office,Meridian,Idaho,West,Office Supplies,Paper,37.94,2,0.0,18.21
+3066,CA-2017-106859,2017-03-13,Second Class,Benjamin Farhat,Home Office,Albuquerque,New Mexico,West,Technology,Phones,140.74,8,0.2,49.26
+3074,CA-2016-125206,2016-01-03,First Class,Lena Radford,Consumer,Los Angeles,California,West,Office Supplies,Storage,114.46,2,0.0,28.62
+3080,CA-2017-101182,2017-09-04,First Class,Katrina Bavinger,Home Office,Apple Valley,California,WEST,Office Supplies,Paper,12.96,2,0.0,6.22
+3088,CA-2017-118773,2017-02-09,Standard Class,Tom Prescott, Consumer ,Houston,Texas,Central,Office Supplies,Appliances,12.99,2,0.8,-32.48
+3090,US-2017-159205,2017-03-31,Second Class,Daniel Byrd,Home Office,Henderson,Kentucky,South,Technology,Phones,671.93,7,0.0,188.14
+3097,CA-2015-114468,2015-08-23,Same Day,Tamara Dahlen,Consumer,Bolingbrook,Illinois,Central,Office Supplies,Appliances,5.77,2,0.8,-13.55
+3098,CA-2017-135692,2017-04-27,Standard Class,Cynthia Voltz,Corporate,Fort Worth,Texas,Central,Office Supplies,Labels,33.12,4,0.2,11.59
+3113,CA-2016-150350,2016-08-23,Standard Class,Maxwell Schwartz,Consumer,Seattle,Washington,West,Technology,Machines,837.6,3,0.2,62.82
+3169,CA-2016-138695,2016-05-28,Standard Class,Kimberly Carter,Corporate,Tallahassee,Florida,South,Furniture,Chairs,390.27,8,0.2,-24.39
+3171,CA-2017-107461,2017-12-21,Second Class,Pete Kriz,Consumer,Columbia,South Carolina,South,Office Supplies,Binders,23.88,6,0.0,11.22
+3174,US-2016-133879,2016-03-21,Standard Class,Kean Takahito,Consumer,Chicago,Illinois,Central,Office Supplies,Art,13.39,3,0.2,1.51
+3175,CA-2017-157483,2017-11-11,Standard Class,Emily Phan,Consumer,,Michigan,Central,Office Supplies,Art,181.86,7,0.0,50.92
+3219,CA-2017-104640,2017-11-10,Standard Class,Frank Hawley,Corporate,New York City,New York,East,Technology,Phones,430.88,2,0.0,124.96
+3230,CA-2014-154641,2014-08-11,Standard Class,Ken Lonsdale,Consumer,New York City,New York,East,Office Supplies,Storage,375.34,1,0.0,18.77
+3233,US-2017-156356,2017-04-16,Standard Class,Natalie DeCherney,Consumer,Houston,Texas,Central,Office Supplies,Binders,2.9,1,0.8,-4.78
+3260,US-2016-162103,2016-11-13,Standard Class,Laurel Beltran,Home Office,Highland Park,Illinois,Central,Office Supplies,Binders,3.14,2,0.8,-4.7
+3265,CA-2016-122518,2016-03-04,Second Class,Randy Ferguson,Corporate,Miami,Florida,South,Office Supplies,Labels,10.08,4,0.2,3.53
+3276,CA-2017-116358,2017-11-02,Standard Class,Kalyca Meade,Corporate,Overland Park,Kansas,Central,Office Supplies,Art,27.78,6,0.0,9.17
+3280,CA-2014-102988,2014-04-05,Second Class,Greg Maxwell,Corporate,Alexandria,Virginia,South,Office Supplies,Art,22.96,7,0.0,6.66
+3319,CA-2015-165057,2015-09-11,Standard Class,Steven Cartwright,Consumer,Redlands,California,West,Office Supplies,Labels,8.64,3,0.0,4.23
+3326,CA-2014-165309,2014-11-11,Standard Class,Karen Daniels,Consumer,Houston,Texas,Central,Office Supplies,Binders,1.23,1,0.8,-1.97
+3337,US-2017-109253,2017-08-21,First Class,Patrick Ryan,Consumer,Oakland,California,West,Furniture,Furnishings,129.92,4,0.0,10.39
+3343,CA-2016-145982,2016-08-27,Second Class,Ted Butterfield,Consumer,Quincy,Massachusetts,East,Furniture,Tables,244.62,1,0.3,20.97
+3348,CA-2015-112014,2015-08-13,Standard Class,Odella Nelson,Corporate,Yucaipa,California,West,Office Supplies,Art,50.8,5,0.0,13.21
+3379,CA-2017-142867,2017-03-17,Standard Class,Philisse Overcash,Home Office,Houston,Texas,Central,Office Supplies,Binders,13.78,6,0.8,-22.04
+3390,CA-2017-148404,2017-10-07,Standard Class,Dean percer,Home Office,Charlotte,North Carolina,South,Furniture,Tables,154.76,3,0.4,-36.11
+3413,CA-2016-100244,2016-09-20,Standard Class,Greg Maxwell,Corporate,San Francisco,California,West,Office Supplies,Art,11.76,4,0.0,3.18
+3426,CA-2015-153381,2015-09-24,Standard Class,Deanra Eno,Home Office,Dubuque,Iowa,Central,Office Supplies,Binders,15.24,4,0.0,6.86
+3426,CA-2015-153381,2015-09-24,Standard Class,Deanra Eno,Home Office,Dubuque,Iowa,Central,Office Supplies,Binders,15.24,4,0.0,6.86
+3465,CA-2017-128699,2017-12-03,,Natalie DeCherney,Consumer,Jacksonville,Florida,South,Technology,Accessories,47.99,1,0.2,7.2
+3469,CA-2016-146143,2016-12-14,,Michael Chen,Consumer,Jackson,Mississippi,South,Furniture,Furnishings,133.38,6,0.0,58.69
+3476,CA-2016-144911,2016-11-27,,Rob Williams,Corporate,Overland Park,Kansas,Central,Technology,Accessories,34.95,5,0.0,15.38
+3478,CA-2014-143385,2014-08-31,Standard Class,Shirley Jackson,Consumer,Santa Fe,New Mexico,West,Technology,Accessories,92.52,9,0.0,18.5
+3522,CA-2016-114482,2016-11-21,Second Class,Denise Monton,Corporate,Des Moines,Iowa,Central,Office Supplies,Paper,40.46,7,,19.83
+3529,CA-2016-130680,2016-06-24,Standard Class,Bill Donatelli,Consumer,San Diego,California,West,Technology,Phones,38.24,4,0.2,-9.56
+3542,CA-2016-157511,2016-09-18,First Class,Seth Vernon,Consumer,Columbus,Ohio,East,Furniture,Furnishings,5.35,3,0.2,1.61
+3582,CA-2017-117807,2017-10-01,Standard Class,Dave Kipp,Consumer,Fremont,Nebraska,Central,Office Supplies,Paper,104.85,1,0.0,50.33
+3592,CA-2014-154186,2014-12-13,Second Class,Ralph Arnett,Consumer,Houston,Texas,Central,Office Supplies,Supplies,2.92,1,0.2,0.37
+3616,CA-2017-112529,2017-11-19,First Class,Stewart Carmichael,Corporate,San Antonio,Texas,Central,Office Supplies,Art,31.78,4,0.2,8.74
+3616,CA-2017-112529,2017-11-19,First Class,Stewart Carmichael,Corporate,San Antonio,Texas,Central,Office Supplies,Art,31.78,4,0.2,8.74
+3708,CA-2014-120544,2014-11-23,Standard Class,Saphhira Shifley,Corporate,Mesquite,Texas,Central,Furniture,Furnishings,6.37,2,0.6,-2.55
+3728,CA-2016-165169,2016-06-05,Standard Class,Janet Lee,Consumer,Newark,Delaware,East,Office Supplies,Art,11.16,2,0.0,2.79
+3782,CA-2015-135314,2015-07-09,Second Class,Matt Collins,Consumer,Philadelphia,Pennsylvania,East,Technology,Phones,269.98,3,0.4,40.5
+3785,CA-2017-125752,2017-07-31,Standard Class,Eugene Hildebrand,Home Office,Fort Lauderdale,Florida,South,Technology,Accessories,41.42,2,0.2,8.28
+3813,CA-2017-147753,2017-03-05,Same Day,Pete Kriz,Consumer,Milwaukee,Wisconsin,CENTRAL,Office Supplies,Labels,25.06,2,0.0,11.78
+3824,CA-2015-140984,2015-09-14,Standard Class,Craig Carroll,Consumer,New York City,New York,East,Office Supplies,Storage,991.2,6,0.0,257.71
+3826,CA-2015-140984,2015-09-14,Standard Class,Craig Carroll,Consumer,New York City,New York,East,Office Supplies,Binders,12.96,9,0.2,4.54
+3835,CA-2014-105984,2014-11-24,Same Day,Muhammed Yedwab,Corporate,Columbus,Ohio,East,Furniture,Chairs,611.06,3,0.3,-34.92
+3837,CA-2014-100363,2014-04-08,Standard Class,Jim Mitchum,Corporate,Glendale,Arizona,West,Office Supplies,Paper,19.01,3,0.2,6.89
+3849,CA-2017-161053,2017-09-22,First Class,Joel Eaton,Consumer,Fayetteville,Arkansas,South,Office Supplies,Binders,,4,0.0,318.3
+3850,CA-2017-161053,2017-09-22,First Class,Joel Eaton,Consumer,Fayetteville,Arkansas,South,Technology,Accessories,34.95,5,0.0,15.38
+3860,CA-2017-154039,2017-02-17,Standard Class,Julie Kriz,Home Office,Chicago,Illinois,Central,Furniture,Tables,480.96,3,0.5,-269.34
+3864,CA-2017-123246,2017-10-17,Second Class,Astrea Jones,Consumer,San Diego,California,West,Office Supplies,Art,10.64,4,0.0,2.77
+3867,CA-2017-146360,2017-04-23,Second Class,Sean Christensen,Consumer,Lawrence,Indiana,Central,Technology,Accessories,155.34,6,0.0,55.92
+3874,CA-2016-136231,2016-09-05,Second Class,Darrin Martin,Consumer,Johnson City,Tennessee,South,Office Supplies,Envelopes,23.47,3,0.2,7.63
+3880,CA-2014-151001,2014-04-05,First Class,John Grady,Corporate,Decatur,Illinois,Central,Office Supplies,Storage,52.1,4,0.2,3.91
+3902,CA-2015-151043,2015-11-14,Standard Class,Maureen Gastineau,Home Office,Philadelphia,Pennsylvania,East,Technology,Accessories,47.98,2,0.2,-1.2
+3995,CA-2015-105627,2015-03-08,Standard Class,Dana Kaydos,Consumer,Kenosha,Wisconsin,Central,Furniture,Bookcases,512.94,3,0.0,97.46
+3997,CA-2015-105627,2015-03-08,Standard Class,Dana Kaydos,Consumer,Kenosha,Wisconsin,Central,Technology,Phones,769.95,5,0.0,223.29
+3999,CA-2015-105627,2015-03-08,Standard Class,Dana Kaydos,Consumer,Kenosha,Wisconsin,Central,Furniture,Furnishings,373.08,6,0.0,82.08
+4001,CA-2014-116834,2014-10-11,Standard Class,Dean percer,Home Office,Seattle,Washington,West,Furniture,Furnishings,63.47,11,0.0,19.04
+4011,CA-2017-100811,2017-11-21,First Class,Cindy Chapman,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Paper,8.45,2,0.2,2.64
+4020,CA-2015-165624,2015-08-23,Standard Class,Fred Harton,Consumer,Atlanta,Georgia,South,Office Supplies,Appliances,25.86,3,0.0,6.72
+4031,CA-2017-124296,2017-12-24,Standard Class,Christine Sundaresam,Consumer,Lafayette,Louisiana,South,Furniture,Chairs,232.88,4,0.0,60.55
+4038,CA-2014-110786,2014-12-29,Standard Class,Anthony Johnson,Corporate,San Francisco,California,West,Furniture,Furnishings,,5,0.0,8.22
+4047,CA-2017-100356,2017-10-21,Standard Class,Susan Pistek,Consumer,Chicago,Illinois,Central,Office Supplies,Appliances,23.99,2,0.8,-62.38
+4070,CA-2016-145303,2016-08-28,First Class,Tom Prescott,Consumer,Dallas,Texas,Central,Office Supplies,Binders,13.14,9,0.8,-21.68
+4072,CA-2016-145303,2016-08-28,First Class,Tom Prescott,Consumer,Dallas,Texas,Central,Furniture,Bookcases,156.37,2,0.32,-52.89
+4081,CA-2016-140417,2016-09-25,Standard Class,Katrina Edelman,Corporate,Tigard,Oregon,West,Office Supplies,Paper,60.05,9,0.2,22.52
+4092,CA-2016-161473,2016-04-01,Standard Class,Thomas Boland,Corporate,New York City,New York,East,Office Supplies,Binders,14.35,3,0.2,4.66
+4101,US-2017-102288,2017-06-19,Standard Class,Zuschuss Carroll,Consumer,Houston,Texas,Central,Office Supplies,Appliances,2.26,1,0.8,-5.21
+4137,CA-2017-105914,2017-10-02,Standard Class,Paul Van Hugh,Home Office,Los Angeles,California,West,Office Supplies,Storage,1575.14,7,0.0,204.77
+4155,CA-2016-139689,2016-12-29,Standard Class,Michael Paige,Corporate,Bristol,Tennessee,South,Office Supplies,Binders,38.09,4,0.7,-27.93
+4159,CA-2014-126907,2014-11-01,Standard Class,Suzanne McNair,Corporate,Chicago,Illinois,Central,Office Supplies,Paper,15.7,3,0.2,5.1
+4164,CA-2015-163587,2015-03-14,Standard Class,Emily Phan,Consumer,Dover,New Hampshire,EAST,Office Supplies,Binders,671.94,3,0.0,315.81
+4219,CA-2017-149881,2017-04-01,First Class,Nick Crebassa,Corporate,San Francisco,California,West,Technology,Machines,4799.98,2,0.2,360.0
+4251,CA-2014-168130,2014-09-19,Same Day,Bill Shonely,Corporate,New York City,New York,East,Furniture,Chairs,887.1,7,0.1,177.42
+4252,CA-2015-155068,2015-10-23,Same Day,Ralph Arnett,Consumer,Lakeland,Florida,South,Technology,Phones,55.94,7,0.2,-13.29
+4259,CA-2016-124793,2016-03-14,First Class,Muhammed MacIntyre,Corporate,Seattle,Washington,West,Furniture,Chairs,196.78,2,0.2,-22.14
+4282,CA-2014-166989,2014-11-14,Standard Class,Robert Marley,Home Office,New York City,New York,East,Furniture,Chairs,69.26,2,0.1,14.62
+4284,CA-2014-103100,2014-12-20,First Class,Adrian Barton,Consumer,Indianapolis,Indiana,Central,Office Supplies,Binders,1103.97,3,0.0,496.79
+4313,CA-2014-125829,2014-11-04,Standard Class,William Brown,Consumer,Los Angeles,California,West,Technology,Machines,447.97,4,0.2,139.99
+4314,CA-2014-123127,2014-09-08,Standard Class,Stefania Perrino,Corporate,Long Beach,New York,East,Office Supplies,Appliances,16.78,2,0.0,4.2
+4317,CA-2015-115945,2015-06-25,Standard Class,Alan Barnes,Consumer,Los Angeles,California,West,Office Supplies,Storage,304.23,3,0.0,9.13
+4332,CA-2017-107909,2017-09-01,Standard Class,Sung Shariari,Consumer,Redmond,Washington,West,Technology,Accessories,19.99,1,0.0,6.8
+4344,CA-2017-105410,2017-03-19,First Class,Natalie DeCherney,Consumer,San Francisco,California,West,Technology,Phones,657.5,6,0.2,-131.5
+4346,CA-2017-105410,2017-03-19,First Class,Natalie DeCherney,Consumer,San Francisco,California,West,Technology,Accessories,199.96,4,0.0,85.98
+4383,US-2015-122784,2015-07-20,Standard Class,Russell Applegate,Consumer,Highland Park,Illinois,Central,Office Supplies,Binders,2.88,5,0.8,-4.46
+4396,CA-2014-142965,2014-07-20,Same Day,Scot Wooten,Consumer,Springfield,Ohio,East,Office Supplies,Binders,27.36,3,0.7,-21.89
+4416,CA-2014-153983,2014-11-29,,Alan Hwang,Consumer,San Francisco,California,West,Technology,Phones,575.92,2,0.2,71.99
+4451,CA-2015-121965,2015-06-19,Standard Class,Logan Haushalter,Consumer,Los Angeles,California,West,Office Supplies,Envelopes,186.69,3,0.0,87.74
+4463,US-2017-125717,2017-09-28,First Class,Darrin Sayre,Home Office,Aurora,Colorado,West,Office Supplies,Binders,76.78,4,0.7,-58.86
+4467,CA-2017-168641,2017-11-24,Standard Class,Kelly Andreada,Consumer,New York City,New York,East,Office Supplies,Art,16.38,9,0.0,7.37
+4471,CA-2017-156895,2017-05-08,Standard Class,Don Jones,Corporate,Philadelphia,Pennsylvania,East,Furniture,Chairs,128.06,3,0.3,-23.78
+4508,US-2014-138247,2014-12-24,Standard Class,Ben Ferrer,Home Office,Los Angeles,California,West,Office Supplies,Storage,20.34,1,0.0,0.2
+4545,CA-2015-126557,2015-07-12,Second Class,Rob Lucas,Consumer,Chicago,Illinois,Central,Technology,Phones,,2,0.2,16.7
+4561,CA-2015-118871,2015-12-04,Second Class,Harry Marie,Corporate,Los Angeles,California,WEST,Office Supplies,Envelopes,271.44,3,0.0,122.15
+4571,US-2015-152128,2015-05-25,Second Class,Nathan Mautz,Home Office,Wichita,Kansas,Central,Office Supplies,Art,21.24,3,0.0,8.07
+4611,US-2017-141852,2017-11-09,Standard Class,Joel Eaton,Consumer,Oceanside,California,West,Furniture,Furnishings,47.12,8,0.0,20.73
+4615,CA-2016-144540,2016-09-05,Standard Class,Gary Hansen,Home Office,Houston,Texas,Central,Office Supplies,Appliances,62.79,3,0.8,-166.39
+4623,CA-2017-147228,2017-09-09,Standard Class,Sean O'Donnell,Consumer,Columbia,Tennessee,South,Office Supplies,Supplies,8.83,3,0.2,-1.99
+4649,CA-2017-129357,2017-05-14,Standard Class,Ken Black,Corporate,Seattle,Washington,West,Office Supplies,Paper,440.19,9,0.0,206.89
+4662,CA-2015-112130,2015-05-03,Standard Class,Stewart Visinsky,Consumer,Philadelphia,Pennsylvania,East,Furniture,Chairs,844.12,6,0.3,-36.18
+4667,CA-2016-116547,2016-01-10,Standard Class,Ken Black,Corporate,Seattle,Washington,West,Furniture,Furnishings,79.92,4,0.0,34.37
+4673,CA-2016-133550,2016-07-31,Standard Class,Ken Lonsdale,Consumer,Detroit,Michigan,Central,Technology,Phones,635.96,4,0.0,165.35
+4691,CA-2014-138681,2014-12-20,First Class,Carol Triggs,Consumer,Tucson,Arizona,West,Technology,Accessories,71.98,3,0.2,21.59
+4710,CA-2017-138149,2017-06-29,,William Brown,Consumer,Los Angeles,California,West,Office Supplies,Art,11.68,2,,3.04
+4712,CA-2014-112403,2014-03-31,Same Day,Jas O'Carroll,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Binders,0.85,1,0.7,-0.6
+4750,CA-2016-123526,2016-12-24,First Class,Benjamin Venier,Corporate,Seattle,Washington,West,Office Supplies,Paper,33.4,5,0.0,16.03
+4753,CA-2017-103499,2017-11-20,Standard Class,Erica Smith,Consumer,Jackson,Tennessee,South,Furniture,Chairs,209.57,2,0.2,-23.58
+4766,CA-2015-118227,2015-04-24,Standard Class,Deborah Brumfield,Home Office,New York City,New York,East,Office Supplies,Art,25.99,1,0.0,7.54
+4792,CA-2015-104346,2015-12-11,Standard Class,Irene Maddox,Consumer,Colorado Springs,Colorado,West,Office Supplies,Paper,85.06,3,0.2,28.71
+4802,US-2016-148901,2016-05-14,Standard Class,Michael Kennedy,Corporate,Jacksonville,Florida,South,Office Supplies,Binders,,2,0.7,-7.61
+4807,CA-2015-137708,2015-11-22,Second Class,Nathan Gelder,Consumer,Los Angeles,California,West,Office Supplies,Paper,42.8,10,0.0,19.26
+4813,CA-2016-121370,2016-11-14,Second Class,Eugene Barchas, Consumer ,Philadelphia,Pennsylvania,East,Technology,Copiers,1199.98,4,0.4,180.0
+4871,CA-2017-131366,2017-11-24,Standard Class,Shaun Chance,Corporate,Lancaster,Pennsylvania,East,Office Supplies,Paper,229.54,7,0.2,83.21
+4873,CA-2017-164042,2017-05-23,Standard Class,Ken Lonsdale,Consumer,Houston,Texas,Central,Office Supplies,Appliances,18.32,5,0.8,-46.72
+4890,CA-2016-163167,2016-11-28,Second Class,Randy Ferguson,Corporate,Marietta,Georgia,South,Office Supplies,Storage,1263.3,6,0.0,315.83
+4916,CA-2015-161830,2015-09-24,Second Class,Max Engle,Consumer,Seattle,Washington,West,Office Supplies,Binders,,3,0.2,5.42
+4936,CA-2015-155124,2015-03-15,Standard Class,Karen Seio,Corporate,Lehi,Utah,West,Technology,Phones,16.78,3,0.2,1.68
+4944,CA-2017-106782,2017-12-21,Standard Class,Liz Preis,Consumer,Lafayette,Indiana,Central,Office Supplies,Storage,375.34,1,0.0,18.77
+4983,CA-2014-160066,2014-11-16,Standard Class,Adam Hart,Corporate,Huntington Beach,California,West,Office Supplies,Labels,5.22,2,0.0,2.4
+4998,CA-2017-155824,2017-03-10,Standard Class,Karen Seio,Corporate,Raleigh,North Carolina,South,Office Supplies,Binders,13.09,4,0.7,-10.04
+5016,CA-2014-153850,2014-11-24,Standard Class,Thea Hendricks,Consumer,Toledo,Ohio,East,Furniture,Furnishings,35.17,7,0.2,9.67
+5024,CA-2016-133795,2016-12-18,Standard Class,Jeremy Ellison,Consumer,San Diego,California,West,Furniture,Furnishings,39.92,4,0.0,11.18
+5030,CA-2017-139304,2017-01-29,Standard Class,Vivek Gonzalez,Consumer,San Francisco,California,West,Office Supplies,Art,8.34,3,0.0,2.17
+5047,CA-2016-158694,2016-11-10,Second Class,Arianne Irving,Consumer,Los Angeles,California,West,Office Supplies,Binders,5.18,3,0.2,1.81
+5054,CA-2015-141243,2015-01-03,Second Class,Amy Hunt,Consumer,Dallas,Texas,Central,Technology,Accessories,398.4,5,0.2,84.66
+5054,CA-2015-141243,2015-01-03,Second Class,Amy Hunt,Consumer,Dallas,Texas,Central,Technology,Accessories,398.4,5,0.2,84.66
+5057,CA-2015-162166,2015-09-08,First Class,Neoma Murray,Consumer,Moreno Valley,California,West,Office Supplies,Paper,26.4,5,0.0,11.88
+5070,CA-2014-124478,2014-08-08,Standard Class,Matt Abelman,Home Office,Trenton,Michigan,Central,Office Supplies,Appliances,167.54,3,0.1,37.23
+5079,CA-2017-143217,2017-11-11,Standard Class,Catherine Glotzbach,Home Office,Milwaukee,Wisconsin,Central,Office Supplies,Binders,18.24,3,0.0,8.57
+5119,CA-2015-127173,2015-09-26,Standard Class,Gene McClure,Consumer,Oceanside,New York,East,Technology,Machines,629.93,7,0.0,296.07
+5135,CA-2017-155607,2017-11-26,Standard Class,Frank Gastineau,Home Office,New York City,New York,East,Office Supplies,Binders,93.34,4,0.2,32.67
+5162,CA-2014-111192,2014-07-30,Standard Class,Tom Stivers,Corporate,Seattle,Washington,West,Furniture,Bookcases,1367.84,8,0.0,259.89
+5174,CA-2015-107741,2015-03-08,First Class,Fred Chung,Corporate,Pueblo,Colorado,West,Office Supplies,Art,3.41,1,0.2,0.89
+5183,CA-2017-108749,2017-09-12,First Class,Don Jones,Corporate,Woonsocket,Rhode Island,East,Office Supplies,Binders,,3,0.0,22.89
+5187,US-2015-154389,2015-11-27,Standard Class,Eugene Hildebrand,Home Office,Philadelphia,Pennsylvania,East,Technology,Phones,748.75,8,0.4,-162.23
+5194,CA-2014-101560,2014-11-28,Second Class,Chris Selesnick,Corporate,Columbia,South Carolina,South,Office Supplies,Paper,85.96,7,0.0,40.4
+5218,CA-2017-134635,2017-04-15,Second Class,Noel Staavos,Corporate,Los Angeles,California,West,Office Supplies,Paper,79.14,3,0.0,36.4
+5234,CA-2014-115084,2014-10-18,Standard Class,Luke Schmidt,Corporate,Texarkana,Arkansas,South,Furniture,Chairs,605.34,6,0.0,145.28
+5243,CA-2017-146367,2017-08-04,Standard Class,Harry Marie,Corporate,Carrollton,Texas,Central,Office Supplies,Binders,3.32,3,0.8,-5.64
+5247,CA-2016-156265,2016-08-02,Second Class,Barry Französisch,Corporate,Los Angeles,California,WEST,Office Supplies,Binders,12.54,2,0.2,4.7
+5247,CA-2016-156265,2016-08-02,Second Class,Barry Französisch,Corporate,Los Angeles,California,WEST,Office Supplies,Binders,12.54,2,0.2,4.7
+5272,CA-2017-125913,2017-01-16,Same Day,Jack O'Briant,Corporate,Los Angeles,California,West,Furniture,Furnishings,27.92,4,0.0,8.1
+5278,CA-2014-113859,2014-09-13,Standard Class,Becky Castell,Home Office,Odessa,Texas,Central,Furniture,Chairs,340.12,6,0.3,-9.72
+5344,US-2014-168501,2014-11-21,Standard Class,Jason Klamczynski,Corporate,Dallas,Texas,Central,Technology,Phones,267.96,5,0.2,16.75
+5358,CA-2014-150490,2014-08-05,Standard Class,Sonia Sunley,Consumer,San Francisco,California,West,Technology,Accessories,16.36,1,0.0,1.64
+5361,US-2017-126060,2017-04-14,Standard Class,Dorothy Wardle,Corporate,Fayetteville,North Carolina,South,Furniture,Bookcases,198.27,8,0.2,-32.22
+5406,US-2016-143280,2016-02-22,Standard Class,Tracy Zic,Consumer,Los Angeles,California,West,Technology,Accessories,36.24,1,0.0,15.22
+5421,US-2016-151827,2016-03-31,Second Class,Carlos Soltero,Consumer,Philadelphia,Pennsylvania,East,Technology,Phones,280.78,3,0.4,-60.84
+5427,CA-2016-153598,2016-12-03,First Class,Neoma Murray, Consumer ,Los Angeles,California,West,Furniture,Furnishings,,6,0.0,51.47
+5431,CA-2017-117422,2017-10-21,Standard Class,Frank Carlisle,Home Office,Lakewood,Ohio,East,Office Supplies,Appliances,161.57,2,0.2,16.16
+5482,CA-2017-105487,2017-10-08,Standard Class,Chris Selesnick,Corporate,San Diego,California,West,Technology,Accessories,,2,0.0,6.48
+5508,CA-2016-150000,2016-04-08,Standard Class,Patrick Gardner,Consumer,Smyrna,Georgia,South,Office Supplies,Envelopes,17.92,4,0.0,8.6
+5509,CA-2015-168529,2015-10-08,Standard Class,Maria Bertelson,Consumer,San Francisco,California,West,Furniture,Furnishings,145.9,5,0.0,62.74
+5521,CA-2017-117667,2017-12-04,Standard Class,Michael Stewart,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Paper,23.92,5,0.2,8.67
+5547,CA-2017-151008,2017-09-07,First Class,Justin MacKendrick,Consumer,Draper,Utah,West,Furniture,Furnishings,25.16,2,0.0,10.57
+5580,CA-2017-137498,2017-09-09,Second Class,Liz Carlisle,Consumer,Los Angeles,California,West,Furniture,Chairs,243.92,5,0.2,-15.25
+5583,CA-2016-161158,2016-05-09,Standard Class,Paul Stevenson,Home Office,New York City,New York,East,Office Supplies,Art,8.0,5,0.0,3.44
+5620,US-2016-124163,2016-09-25,Standard Class,Steve Chapman,Corporate,La Crosse,Wisconsin,Central,Technology,Accessories,499.95,5,0.0,174.98
+5655,CA-2016-145261,2016-12-18,First Class,Adrian Hane,Home Office,Salem,Oregon,West,Office Supplies,Binders,45.24,4,0.7,-30.16
+5675,CA-2016-146318,2016-01-22,Standard Class,Marc Crier,Consumer,Seattle,Washington,West,Office Supplies,Paper,12.96,2,0.0,6.22
+5690,CA-2015-119550,2015-12-26,Standard Class,Roger Barcio, Home Office ,Houston,Texas,Central,Furniture,Chairs,275.06,3,0.3,-90.38
+5695,US-2015-138093,2015-12-10,Standard Class,Kalyca Meade,Corporate,Baltimore,Maryland,East,Furniture,Chairs,542.94,3,0.0,141.16
+5726,CA-2015-103933,2015-09-25,First Class,Dan Reichenbach,Corporate,New York City,New York,East,Technology,Accessories,899.91,9,0.0,395.96
+5767,CA-2016-149685,2016-10-08,Standard Class,Peter McVee,Home Office,San Antonio,Texas,Central,Office Supplies,Labels,60.14,6,0.2,20.3
+5773,CA-2015-158939,2015-11-26,Standard Class,Erin Ashbrook, Corporate ,Springfield,Missouri,Central,Technology,Copiers,599.99,1,0.0,234.0
+5811,US-2015-163279,2015-03-22,Standard Class,Justin Deggeller,Corporate,San Diego,California,West,Office Supplies,Paper,105.52,4,0.0,48.54
+5843,CA-2015-126725,2015-11-17,Standard Class,Brian Stugart,Consumer,San Diego,California,West,Office Supplies,Storage,304.9,5,0.0,6.1
+5847,CA-2015-126725,2015-11-17,Standard Class,Brian Stugart,Consumer,San Diego,California,West,Furniture,Chairs,225.57,2,0.2,2.82
+5864,CA-2016-101525,2016-05-01,Second Class,Chris McAfee,Consumer,Little Rock,Arkansas,South,Office Supplies,Art,11.16,2,0.0,4.35
+5889,CA-2015-147879,2015-05-07,Standard Class,Chris Cortes,Consumer,Owensboro,Kentucky,South,Office Supplies,Paper,45.68,2,0.0,21.01
+5890,CA-2016-166625,2016-04-14,First Class,Jill Matthias,Consumer,Baltimore,Maryland,East,Office Supplies,Binders,,2,0.0,11.78
+5905,US-2017-153948,2017-11-06,Same Day,Frank Merwin,Home Office,San Francisco,California,West,Office Supplies,Paper,26.4,5,0.0,12.67
+5908,US-2016-113985,2016-12-02,Standard Class,Keith Dawkins,Corporate,San Jose,California,West,Office Supplies,Binders,24.7,2,0.2,9.26
+5923,US-2015-126977,2015-09-17,Standard Class,Peter Fuller,Consumer,New York City,New York,East,Technology,Phones,67.8,4,0.0,1.36
+5951,CA-2017-161046,2017-03-05,Same Day,Claudia Bergmann,Corporate,Southaven,Mississippi,South,Office Supplies,Appliances,262.24,2,,78.67
+5965,CA-2017-119011,2017-08-20,Standard Class,Lisa Ryan,Corporate,San Francisco,California,West,Office Supplies,Supplies,17.22,3,0.0,5.17
+5995,CA-2016-162187,2016-12-11,Same Day,Noel Staavos,Corporate,Columbus,Ohio,East,Office Supplies,Supplies,13.52,2,,1.69
+6004,US-2017-146878,2017-09-21,Standard Class,Dan Lawera,Consumer,Miami,Florida,SOUTH,Office Supplies,Binders,,1,0.7,-8.61
+6049,CA-2015-105571,2015-11-07,Standard Class,Christine Phan,Corporate,,Florida,South,Office Supplies,Binders,1345.49,5,0.7,-1031.54
+6066,CA-2015-119942,2015-04-05,First Class,Ted Trevino,Consumer,Philadelphia,Pennsylvania,East,Office Supplies,Labels,23.9,6,0.2,7.77
+6077,CA-2016-151561,2016-09-01,Standard Class,Patrick Gardner,Consumer,New York City,New York,East,Technology,Accessories,468.9,6,0.0,206.32
+6101,CA-2017-100111,2017-09-20,Standard Class,Seth Vernon,Consumer,New York City,New York,East,Technology,Phones,1299.66,2,0.0,350.91
+6115,CA-2016-124590,2016-11-12,Standard Class,Susan Pistek,Consumer,Parma,Ohio,East,Furniture,Chairs,449.37,2,0.3,-12.84
+6123,CA-2017-152660,2017-12-04,Standard Class,Christy Brittain,Consumer,Chicago,Illinois,Central,Office Supplies,Storage,61.57,2,0.2,4.62
+6129,US-2014-158400,2014-10-25,First Class,Aaron Hawkins,Corporate,San Francisco,California,West,Office Supplies,Binders,49.41,4,0.2,18.53
+6130,CA-2017-162033,2017-03-26,Standard Class,Evan Minnotte,Home Office,Virginia Beach,Virginia,South,Technology,Accessories,53.25,3,0.0,20.77
+6168,CA-2015-142433,2015-04-20,Standard Class,Erica Smith,Consumer,Houston,Texas,Central,Office Supplies,Paper,117.46,3,0.2,44.05
+6179,CA-2015-158421,2015-09-21,Standard Class,Giulietta Baptist,Consumer,Columbia,South Carolina,South,Office Supplies,Paper,23.92,4,0.0,11.72
+6228,CA-2014-148782,2014-11-02,Standard Class,Patrick O'Brill,Consumer,Irving,Texas,Central,Technology,Phones,88.78,3,0.2,7.77
+6235,US-2017-142188,2017-09-11,Same Day,Jennifer Ferguson,Consumer,Seattle,Washington,West,Office Supplies,Binders,1471.96,5,0.2,459.99
+6256,CA-2017-139444,2017-09-09,Standard Class,Grace Kelly,Corporate,Plano,Texas,Central,Office Supplies,Labels,9.86,4,0.2,3.45
+6274,US-2016-139087,2016-07-17,Second Class,Dennis Kane,Consumer,Seattle,Washington,West,Furniture,Furnishings,12.42,3,0.0,4.47
+6307,CA-2016-163328,2016-11-04,Second Class,Tracy Poddar,Corporate,Eugene,Oregon,West,Furniture,Chairs,104.78,1,0.2,-14.41
+6394,CA-2016-129126,2016-12-14,Standard Class,Pete Kriz,Consumer,New York City,New York,East,Office Supplies,Fasteners,21.48,6,0.0,10.53
+6437,US-2017-116897,2017-05-27,First Class,James Galang,Consumer,Pocatello,Idaho,West,Office Supplies,Storage,477.15,5,0.0,28.63
+6448,US-2017-119816,2017-03-04,Second Class,Tonja Turnell,Home Office,Houston,Texas,Central,Office Supplies,Labels,2.46,1,0.2,0.86
+6457,CA-2014-110065,2014-08-05,Standard Class,Stephanie Phelps,Corporate,New York City,New York,East,Technology,Phones,135.99,1,0.0,36.72
+6480,CA-2017-140872,2017-06-03,Standard Class,Nick Radford,Consumer,Pembroke Pines,Florida,South,Technology,Phones,503.96,5,0.2,50.4
+6491,CA-2014-149594,2014-09-15,Standard Class,Monica Federle,Corporate,Philadelphia,Pennsylvania,East,Furniture,Furnishings,,4,0.2,16.89
+6495,CA-2017-111262,2017-10-28,Second Class,Keith Herrera,Consumer,Houston,Texas,Central,Technology,Accessories,24.0,2,0.2,-2.7
+6588,CA-2017-104731,2017-07-21,,Anne McFarland,Consumer,Salem,Virginia,SOUTH,Furniture,Bookcases,302.94,3,0.0,69.68
+6590,CA-2017-104731,2017-07-21,Standard Class,Anne McFarland,Consumer,Salem,Virginia,South,Office Supplies,Supplies,231.72,2,0.0,11.59
+6603,CA-2014-154095,2014-12-02,Standard Class,Odella Nelson,Corporate,Clinton,Maryland,East,Office Supplies,Labels,15.66,6,0.0,7.2
+6603,CA-2014-154095,2014-12-02,Standard Class,Odella Nelson,Corporate,Clinton,Maryland,East,Office Supplies,Labels,15.66,6,0.0,7.2
+6608,CA-2016-148852,2016-05-26,Standard Class,Stewart Visinsky, Consumer ,Santa Ana,California,West,Furniture,Chairs,484.7,6,0.2,-84.82
+6637,CA-2017-144498,2017-05-06,Same Day,Mick Brown,Consumer,Charlotte,North Carolina,South,Office Supplies,Labels,122.12,5,0.2,39.69
+6639,CA-2017-103352,2017-11-27,Second Class,Resi Pölking,Consumer,New York City,New York,East,Office Supplies,Binders,107.42,6,0.2,36.26
+6642,CA-2017-128328,2017-08-05,Standard Class,Patrick O'Donnell,Consumer,Indianapolis,Indiana,Central,Technology,Accessories,79.78,2,0.0,29.52
+6642,CA-2017-128328,2017-08-05,Standard Class,Patrick O'Donnell,Consumer,Indianapolis,Indiana,Central,Technology,Accessories,79.78,2,0.0,29.52
+6652,US-2017-124779,2017-09-08,First Class,Barry Französisch,Corporate,Arlington,Texas,Central,Furniture,Furnishings,21.18,2,0.6,-11.65
+6674,CA-2015-135510,2015-09-05,Standard Class,Tamara Willingham,Home Office,Charlottesville,Virginia,South,Furniture,Furnishings,67.96,4,0.0,12.23
+6684,CA-2014-109134,2014-11-05,Standard Class,Deanra Eno,Home Office,Los Angeles,California,West,Furniture,Furnishings,20.04,6,0.0,8.82
+6686,US-2015-129637,2015-12-17,Standard Class,Mick Crebagga,Consumer,Bloomington,Illinois,Central,Furniture,Furnishings,41.55,2,0.6,-19.74
+6700,CA-2017-145429,2017-07-21,Standard Class,Shaun Weien,Consumer,San Diego,California,West,Furniture,Chairs,225.3,2,0.2,22.53
+6716,CA-2017-107629,2017-12-14,Same Day,Dave Brooks,Consumer,Skokie,Illinois,Central,Office Supplies,Art,95.23,6,0.2,25.0
+6732,CA-2015-156734,2015-06-18,First Class,Benjamin Venier,Corporate,Smyrna,Tennessee,South,Office Supplies,Paper,20.74,4,0.2,7.26
+6753,CA-2016-154767,2016-06-28,Second Class,Becky Pak,Consumer,Paterson,New Jersey,East,Office Supplies,Paper,61.96,2,0.0,27.88
+6783,CA-2017-121293,2017-07-25,Second Class,John Castell,Consumer,Philadelphia,Pennsylvania,East,Furniture,Furnishings,20.1,4,0.2,3.01
+6790,CA-2015-161445,2015-09-07,Second Class,Corey Catlett,Corporate,Durham,North Carolina,South,Office Supplies,Art,140.74,4,0.2,12.31
+6821,CA-2017-163860,2017-12-28,Standard Class,Lori Olson, Corporate ,Peoria,Illinois,Central,Furniture,Chairs,113.37,2,0.3,-3.24
+6822,CA-2017-163860,2017-12-28,Standard Class,Lori Olson,Corporate,Peoria,Illinois,Central,Furniture,Furnishings,2.96,2,0.6,-1.41
+6827,CA-2016-118689,2016-10-02,Standard Class,Tamara Chand,Corporate,Lafayette,Indiana,Central,Technology,Copiers,17499.95,5,0.0,8399.98
+6829,CA-2016-118689,2016-10-02,Standard Class,Tamara Chand,Corporate,Lafayette,Indiana,Central,Office Supplies,Binders,34.37,7,0.0,16.84
+6836,CA-2017-142643,2017-10-15,Standard Class,Dionis Lloyd,Corporate,Thousand Oaks,California,West,Office Supplies,Labels,152.65,5,0.0,70.22
+6837,CA-2017-142643,2017-10-15,Standard Class,Dionis Lloyd,Corporate,Thousand Oaks,California,West,Furniture,Furnishings,22.72,1,0.0,9.32
+6842,CA-2016-123946,2016-09-12,Standard Class,Anthony Johnson,Corporate,Springfield,Virginia,South,Technology,Accessories,20.7,3,0.0,1.66
+6859,CA-2017-128965,2017-04-17,Standard Class,Pamela Stobb,Consumer,Los Angeles,California,West,Office Supplies,Labels,7.38,2,0.0,3.47
+6910,CA-2014-126277,2014-09-13,Second Class,Lena Hernandez,Consumer,Columbus,Ohio,East,Office Supplies,Binders,2.5,3,0.7,-2.0
+6915,CA-2014-142510,2014-12-22,Standard Class,Nora Preis,Consumer,Chicago,Illinois,Central,Office Supplies,Storage,132.16,1,0.2,9.91
+6969,CA-2015-110765,2015-10-16,Second Class,Michael Paige,Corporate,New York City,New York,East,Technology,Phones,824.97,3,0.0,214.49
+6990,CA-2017-165099,2017-12-11,First Class,Dennis Kane,Consumer,Abilene,Texas,Central,Office Supplies,Appliances,1.39,2,0.8,-3.76
+7017,CA-2014-114790,2014-03-11,Second Class,Filia McAdams,Corporate,Richmond,Kentucky,South,Technology,Phones,587.97,3,0.0,164.63
+7028,CA-2017-131653,2017-01-29,Standard Class,Rob Dowd,Consumer,New York City,New York,East,Office Supplies,Labels,5.22,2,0.0,2.4
+7081,CA-2016-106950,2016-09-02,Standard Class,Joe Elijah,Consumer,Charlotte,North Carolina,SOUTH,Furniture,Tables,472.52,3,0.4,-149.63
+7089,CA-2015-105844,2015-10-25,Second Class,Jennifer Ferguson,Consumer,Sparks,Nevada,West,Office Supplies,Art,79.36,4,0.0,23.81
+7094,CA-2015-119480,2015-01-09,Standard Class,Craig Carroll,Consumer,Henderson,Kentucky,South,Office Supplies,Paper,51.55,5,0.0,24.23
+7100,CA-2015-124933,2015-12-26,Second Class,David Flashing,Consumer,New York City,New York,East,Office Supplies,Paper,212.64,6,0.0,99.94
+7126,CA-2016-123176,2016-09-27,Second Class,James Galang,Consumer,Atlanta,Georgia,South,Office Supplies,Paper,17.94,3,0.0,8.79
+7135,CA-2017-141439,2017-11-26,Standard Class,Tonja Turnell,Home Office,Richmond,Indiana,Central,Technology,Phones,89.98,2,,43.19
+7138,CA-2015-163965,2015-11-20,Standard Class,Sung Shariari, Consumer ,Miami,Florida,South,Office Supplies,Storage,17.44,2,0.2,1.31
+7145,US-2017-141558,2017-03-11,Standard Class,Marc Harrigan,Home Office,Philadelphia,Pennsylvania,East,Office Supplies,Binders,12.29,1,0.7,-8.61
+7151,CA-2017-100412,2017-12-22,Standard Class,Sharelle Roach,Home Office,Tuscaloosa,Alabama,South,Furniture,Chairs,141.96,2,0.0,35.49
+7185,CA-2017-133102,2017-08-17,Standard Class,Emily Ducich,Home Office,Houston,Texas,Central,Office Supplies,Supplies,5.55,2,0.2,-1.04
+7192,CA-2016-116918,2016-10-01,Second Class,Jamie Kunitz,Consumer,Hialeah,Florida,South,Office Supplies,Binders,5.39,4,0.7,-4.49
+7197,CA-2014-116785,2014-04-26,Standard Class,Marc Harrigan,Home Office,Los Angeles,California,WEST,Office Supplies,Art,,5,0.0,6.21
+7205,CA-2015-136658,2015-09-10,,Bobby Odegard,Consumer,New York City,New York,East,Office Supplies,Art,6.08,2,0.0,2.07
+7237,CA-2014-138737,2014-12-07,First Class,Frank Preis,Consumer,Los Angeles,California,West,Office Supplies,Art,8.64,3,0.0,2.42
+7240,CA-2016-101651,2016-12-24,Standard Class,Sean Christensen,Consumer,San Jose,California,West,Office Supplies,Envelopes,39.76,7,0.0,18.69
+7263,CA-2017-156363,2017-10-22,Standard Class,Marina Lichtenstein,Corporate,Philadelphia,Pennsylvania,East,Technology,Phones,32.7,5,0.4,-6.54
+7276,CA-2015-144519,2015-11-13,Standard Class,Arthur Wiediger,Home Office,Helena,Montana,West,Furniture,Furnishings,63.98,7,0.0,21.75
+7278,CA-2016-157217,2016-07-19,First Class,Tracy Collins,Home Office,San Francisco,California,West,Technology,Phones,35.98,2,0.2,4.5
+7279,CA-2016-157217,2016-07-19,First Class,Tracy Collins,Home Office,San Francisco,California,West,Technology,Accessories,389.97,3,0.0,132.59
+7299,CA-2014-163468,2014-11-18,First Class,Joe Kamberova,Consumer,Des Plaines,Illinois,Central,Furniture,Tables,292.1,4,,-175.26
+7302,CA-2014-163468,2014-11-18,First Class,Joe Kamberova,Consumer,Des Plaines,Illinois,Central,Office Supplies,Binders,2.89,3,0.8,-4.92
+7306,CA-2014-137274,2014-03-29,Standard Class,Mike Gockenbach,Consumer,Plano,Texas,Central,Furniture,Tables,890.84,3,0.3,-152.72
+7315,CA-2016-121377,2016-05-28,Standard Class,Tanja Norvell,Home Office,Park Ridge,Illinois,Central,Technology,Phones,286.4,1,0.2,25.06
+7339,CA-2014-163412,2014-12-20,Second Class,Suzanne McNair,Corporate,New York City,New York,East,Furniture,Chairs,192.19,3,0.1,36.3
+7351,CA-2017-142125,2017-10-21,Standard Class,Jennifer Braxton,Corporate,Milwaukee,Wisconsin,CENTRAL,Office Supplies,Binders,21.9,5,0.0,10.51
+7354,CA-2016-151974,2016-09-22,Standard Class,Robert Dilbeck,Home Office,Philadelphia,Pennsylvania,East,Office Supplies,Labels,16.52,5,0.2,5.37
+7393,CA-2017-147844,2017-05-02,,Dorothy Dickinson,Consumer,Los Angeles,California,West,Office Supplies,Paper,15.7,5,0.0,7.07
+7409,CA-2016-129728,2016-05-30,Standard Class,Jason Gross,Corporate,Los Angeles,California,West,Furniture,Furnishings,167.84,8,0.0,11.75
+7423,US-2016-114013,2016-03-13,Second Class,Stewart Carmichael,Corporate,Philadelphia,Pennsylvania,East,Technology,Machines,449.1,3,0.7,-643.71
+7465,CA-2016-103709,2016-09-08,Standard Class,Liz Preis,Consumer,Visalia,California,West,Office Supplies,Paper,34.24,8,0.0,15.41
+7477,CA-2014-167199,2014-01-06,Standard Class,Maria Etezadi, Home Office ,Henderson,Kentucky,South,Office Supplies,Art,5.48,2,0.0,1.48
+7502,CA-2017-121048,2017-07-14,Standard Class,Toby Carlisle,Consumer,Westminster,California,WEST,Technology,Phones,470.38,3,0.2,52.92
+7505,CA-2016-158043,2016-01-31,Second Class,Jason Klamczynski,Corporate,Atlantic City,New Jersey,East,Office Supplies,Envelopes,23.36,2,0.0,11.68
+7520,US-2017-167920,2017-12-09,Second Class,John Lee,Consumer,Richmond,Kentucky,SOUTH,Office Supplies,Labels,5.76,2,0.0,2.65
+7523,CA-2016-162383,2016-09-05,Standard Class,Maribeth Dona,Consumer,Lancaster,Ohio,East,Office Supplies,Binders,8.86,6,0.7,-6.49
+7547,CA-2014-103492,2014-10-10,Standard Class,Craig Molinari,Corporate,Huntsville,Texas,Central,Technology,Phones,755.94,7,0.2,66.15
+7563,US-2016-104815,2016-09-03,Standard Class,Rob Beeghly,Consumer,Chicago,Illinois,Central,Furniture,Bookcases,198.74,4,0.3,0.0
+7588,CA-2014-163223,2014-03-21,Standard Class,Kristen Hastings,Corporate,Springfield,Virginia,South,Office Supplies,Binders,122.94,3,0.0,59.01
+7617,CA-2016-144309,2016-12-10,Standard Class,Chris McAfee,Consumer,Watertown,New York,East,Office Supplies,Paper,18.54,2,0.0,8.71
+7625,CA-2015-136805,2015-05-23,Second Class,Nathan Mautz,Home Office,Detroit,Michigan,Central,Office Supplies,Appliances,850.5,5,0.1,245.7
+7646,CA-2015-161452,2015-04-05,Standard Class,Carol Adams,Corporate,Los Angeles,California,West,Furniture,Chairs,892.22,3,0.2,89.22
+7674,CA-2015-130974,2015-11-27,Second Class,Matt Abelman,Home Office,Everett,Massachusetts,East,Office Supplies,Paper,154.9,5,0.0,69.71
+7675,CA-2015-130974,2015-11-27,,Matt Abelman,Home Office,Everett,Massachusetts,East,Furniture,Tables,446.07,4,0.3,0.0
+7687,CA-2016-169838,2016-11-25,Standard Class,Brenda Bowman,Corporate,Jackson,Michigan,Central,Furniture,Tables,,9,0.0,329.41
+7687,CA-2016-169838,2016-11-25,Standard Class,Brenda Bowman,Corporate,Jackson,Michigan,Central,Furniture,Tables,,9,0.0,329.41
+7688,CA-2016-169838,2016-11-25,Standard Class,Brenda Bowman,Corporate,Jackson,Michigan,Central,Office Supplies,Binders,17.3,1,0.0,8.3
+7691,US-2017-128951,2017-07-15,First Class,Ricardo Sperren,Corporate,Suffolk,Virginia,South,Furniture,Tables,872.94,3,0.0,157.13
+7713,CA-2017-139353,2017-10-28,Second Class,Janet Martin,Consumer,Fayetteville,North Carolina,South,Office Supplies,Storage,147.18,2,0.2,-29.44
+7714,CA-2017-139353,2017-10-28,Second Class,Janet Martin,Consumer,Fayetteville,North Carolina,South,Office Supplies,Paper,47.95,3,0.2,16.18
+7718,CA-2015-149636,2015-01-06,Standard Class,Stefania Perrino,Corporate,Colorado Springs,Colorado,West,Office Supplies,Binders,1.94,2,0.7,-1.36
+7747,CA-2015-109113,2015-12-19,Standard Class,Eileen Kiefer,Home Office,Chicago,Illinois,Central,Technology,Accessories,25.49,2,0.2,4.78
+7748,CA-2015-156153,2015-05-31,Second Class,Carl Weiss,Home Office,Long Beach,New York,East,Office Supplies,Fasteners,7.56,6,0.0,0.3
+7757,CA-2017-100902,2017-11-17,Standard Class,Clytie Kelty,Consumer,Charlotte,North Carolina,South,Technology,Accessories,431.16,5,0.2,107.79
+7772,CA-2016-108196,2016-11-25,Standard Class,Cindy Stewart,Consumer,Lancaster,Ohio,East,Office Supplies,Binders,456.59,2,0.7,-304.39
+7777,CA-2014-166961,2014-12-27,Standard Class,Cynthia Delaney,Home Office,Moreno Valley,California,West,Office Supplies,Fasteners,7.86,3,0.0,3.62
+7792,CA-2016-108364,2016-12-19,Standard Class,Barry Pond,Corporate,Chicago,Illinois,Central,Office Supplies,Binders,1.8,5,0.8,-2.88
+7796,CA-2015-112711,2015-07-12,Standard Class,Fred McMath,Consumer,Amarillo,Texas,Central,Technology,Phones,307.17,4,0.2,30.72
+7822,CA-2016-169334,2016-10-21,Second Class,Giulietta Weimer,Consumer,Jackson,Tennessee,South,Office Supplies,Storage,111.67,9,0.2,6.98
+7833,CA-2016-112382,2016-05-09,Standard Class,Mick Brown,Consumer,Houston,Texas,Central,Technology,Phones,,2,0.2,1.91
+7841,US-2014-137869,2014-03-28,Standard Class,Christina VanderZanden,Consumer,Des Moines,Iowa,Central,Furniture,Tables,1184.72,4,0.0,106.62
+7853,CA-2014-169649,2014-12-09,Standard Class,Thomas Seio,Corporate,Chicago,Illinois,Central,Office Supplies,Appliances,20.39,2,,-53.01
+7898,CA-2017-128363,2017-08-13,Standard Class,Dan Campbell, Consumer ,Memphis,Tennessee,South,Office Supplies,Appliances,272.05,7,0.2,30.61
+7929,CA-2017-120404,2017-11-20,Second Class,Katharine Harms,Corporate,New York City,New York,East,Furniture,Furnishings,50.97,3,0.0,9.17
+7945,CA-2017-134194,2017-12-25,Standard Class,Guy Armstrong,Consumer,Dallas,Texas,Central,Office Supplies,Art,31.74,2,0.2,2.38
+7956,CA-2017-131807,2017-10-05,Standard Class,Greg Guthrie,Corporate,Chico,California,West,Furniture,Chairs,435.17,4,0.2,-59.84
+7989,US-2016-117793,2016-08-23,Standard Class,Matt Abelman,Home Office,Sheboygan,Wisconsin,Central,Office Supplies,Labels,37.59,3,0.0,17.67
+8039,CA-2017-109393,2017-06-30,Second Class,John Castell,Consumer,Los Angeles,California,West,Furniture,Bookcases,436.0,3,0.15,5.13
+8041,CA-2017-121489,2017-08-21,Second Class,Candace McMahon,Corporate,Seattle,Washington,West,Office Supplies,Storage,572.58,6,0.0,34.35
+8079,CA-2015-106187,2015-06-23,Standard Class,Randy Ferguson,Corporate,East Point,Georgia,South,Technology,Accessories,75.0,3,0.0,18.0
+8088,CA-2016-106621,2016-09-29,Second Class,Dario Medina,Corporate,Yuma,Arizona,West,Office Supplies,Art,10.5,4,0.2,1.18
+8095,CA-2017-133046,2017-07-27,Second Class,Dennis Kane,Consumer,Seattle,Washington,West,Office Supplies,Paper,26.2,4,,12.05
+8108,CA-2017-159149,2017-02-17,First Class,Cyra Reiten,Home Office,Houston,Texas,Central,Technology,Phones,438.34,4,0.2,-87.67
+8137,CA-2016-118073,2016-08-12,Standard Class,Cindy Schnelling,Corporate,Lakeland,Florida,South,Furniture,Tables,562.29,7,0.45,-255.59
+8154,CA-2017-140151,2017-03-23,First Class,Raymond Buch,Consumer,Seattle,Washington,WEST,Technology,Copiers,13999.96,4,0.0,6719.98
+8155,US-2017-143770,2017-03-20,Standard Class,Roger Demir,Consumer,Middletown,Connecticut,East,Technology,Accessories,238.0,2,0.0,38.08
+8161,CA-2016-134138,2016-02-16,Standard Class,John Dryer,Consumer,Belleville,New Jersey,East,Furniture,Chairs,227.96,2,0.0,36.47
+8162,CA-2015-120915,2015-09-28,Second Class,Jennifer Jackson,Consumer,New York City,New York,East,Office Supplies,Appliances,293.52,6,0.0,76.32
+8169,CA-2017-107174,2017-11-06,Standard Class,Adam Bellavance,Home Office,Seattle,Washington,WEST,Furniture,Tables,2036.86,7,0.0,366.63
+8185,US-2017-101721,2017-07-23,Standard Class,Maribeth Yedwab,Corporate,Chicago,Illinois,Central,Office Supplies,Paper,63.31,3,0.2,20.58
+8197,CA-2017-102736,2017-09-05,Standard Class,Liz Preis,Consumer,Knoxville,Tennessee,South,Technology,Accessories,89.57,4,0.2,-1.12
+8232,CA-2016-162355,2016-06-30,Second Class,Philip Fox,Consumer,Sandy Springs,Georgia,South,Furniture,Bookcases,1266.86,7,0.0,291.38
+8233,CA-2014-158225,2014-09-22,Standard Class,Sanjit Engle,Consumer,San Jose,California,West,Office Supplies,Storage,169.45,5,0.0,42.36
+8258,CA-2017-152310,2017-08-12,Standard Class,Dana Kaydos,Consumer,Seattle,Washington,West,Technology,Accessories,174.95,5,0.0,12.25
+8275,CA-2017-164112,2017-06-30,Standard Class,Neil Ducich,Corporate,Mount Vernon,New York,East,Office Supplies,Storage,1085.42,7,0.0,282.21
+8283,CA-2015-154284,2015-12-21,Second Class,Sam Zeldin,Home Office,Saint Charles,Illinois,Central,Technology,Machines,600.53,2,0.3,137.26
+8289,CA-2014-156244,2014-08-12,Standard Class,Duane Huffman,Home Office,Miami,Florida,South,Technology,Accessories,158.93,7,0.2,41.72
+8303,US-2017-167318,2017-07-26,Standard Class,George Zrebassa,Corporate,Los Angeles,California,West,Furniture,Chairs,362.35,3,0.2,45.29
+8305,CA-2017-135419,2017-11-03,Standard Class,Bruce Geld,Consumer,Bakersfield,California,West,Furniture,Tables,486.37,4,0.2,36.48
+8335,CA-2016-153269,2016-03-09,First Class,Pamela Stobb,Consumer,Andover,Massachusetts,East,Office Supplies,Binders,51.8,4,0.0,23.31
+8339,CA-2014-153087,2014-12-27,Standard Class,Tamara Chand,Corporate,Decatur,Alabama,South,Technology,Accessories,498.0,5,0.0,184.26
+8341,CA-2014-161634,2014-11-14,Standard Class,Chris Cortes, Consumer ,Chesapeake,Virginia,South,Office Supplies,Paper,32.4,5,0.0,15.55
+8389,CA-2014-139423,2014-11-01,Standard Class,Deirdre Greer,Corporate,Orange,New Jersey,East,Office Supplies,Appliances,76.12,2,0.0,22.07
+8401,CA-2015-110814,2015-12-05,Second Class,Brian Derr,Consumer,New York City,New York,East,Office Supplies,Binders,232.4,5,0.2,78.44
+8406,CA-2017-140480,2017-07-08,Standard Class,Harold Engle,Corporate,Newark,Delaware,East,Technology,Accessories,141.9,5,0.0,58.18
+8449,CA-2017-125451,2017-10-23,First Class,Adam Hart,Corporate,Cranston,Rhode Island,East,Furniture,Tables,637.9,3,0.3,-127.58
+8455,CA-2016-125087,2016-04-18,Standard Class,Thea Hudgings,Corporate,Houston,Texas,Central,Furniture,Furnishings,127.88,5,0.6,-67.14
+8478,CA-2015-145758,2015-10-30,Same Day,Barry Französisch,Corporate,New York City,New York,East,Technology,Machines,1035.8,4,0.0,269.31
+8512,CA-2016-103359,2016-12-22,Standard Class,Lena Creighton,Consumer,New York City,New York,East,Office Supplies,Binders,25.58,2,0.2,8.95
+8527,CA-2017-161172,2017-03-16,Same Day,Susan Pistek,Consumer,Columbus,Ohio,East,Office Supplies,Binders,5.19,3,0.7,-3.46
+8540,CA-2017-147354,2017-03-09,Standard Class,Karl Braun,Consumer,Los Angeles,California,West,Technology,Copiers,479.98,2,0.2,60.0
+8555,CA-2016-102092,2016-12-09,First Class,Paul MacIntyre,Consumer,Springfield,Virginia,South,Furniture,Tables,1056.86,7,0.0,158.53
+8559,CA-2016-132829,2016-12-23,Second Class,Laura Armstrong,Corporate,,Texas,Central,Office Supplies,Labels,45.36,9,0.2,14.74
+8573,CA-2014-121629,2014-11-28,Standard Class,Brian Thompson,Consumer,Houston,Texas,Central,Technology,Machines,998.85,5,0.4,-199.77
+8595,CA-2017-159667,2017-11-09,Standard Class,Peter McVee,Home Office,Jacksonville,Florida,South,Technology,Phones,499.17,4,0.2,31.2
+8597,CA-2014-111934,2014-05-05,First Class,Giulietta Dortch,Corporate,Arlington,Virginia,South,Office Supplies,Paper,35.44,1,0.0,16.66
+8638,CA-2017-151281,2017-04-27,Standard Class,Henry MacAllister,Consumer,Seattle,Washington,WEST,Furniture,Furnishings,139.58,7,0.0,39.08
+8639,CA-2017-118346,2017-07-23,First Class,Philisse Overcash,Home Office,Kenosha,Wisconsin,Central,Technology,Accessories,399.95,5,0.0,143.98
+8650,CA-2016-164574,2016-07-29,Standard Class,Ritsa Hightower,Consumer,Charlotte,North Carolina,South,Office Supplies,Binders,27.4,3,0.7,-20.09
+8657,CA-2014-142769,2014-09-13,Same Day,Resi Pölking,Consumer,Seattle,Washington,West,Office Supplies,Paper,48.94,1,0.0,24.47
+8661,CA-2017-124765,2017-11-25,Standard Class,Henia Zydlo,Consumer,Fort Lauderdale,Florida,South,Furniture,Bookcases,723.92,5,0.2,-81.44
+8672,US-2014-159611,2014-12-27,Second Class,Karl Braun,Consumer,Cleveland,Ohio,East,Office Supplies,Storage,118.16,2,,-25.11
+8673,CA-2017-163265,2017-02-16,Standard Class,Joy Smith,Consumer,Decatur,Illinois,Central,Office Supplies,Fasteners,18.37,2,0.2,6.2
+8687,CA-2016-144015,2016-06-26,Same Day,Adam Hart,Corporate,Los Angeles,California,West,Office Supplies,Supplies,231.72,2,0.0,11.59
+8687,CA-2016-144015,2016-06-26,Same Day,Adam Hart,Corporate,Los Angeles,California,West,Office Supplies,Supplies,231.72,2,0.0,11.59
+8714,CA-2017-136623,2017-07-11,Standard Class,Tom Stivers,Corporate,San Diego,California,West,Technology,Phones,71.95,6,0.2,5.4
+8755,CA-2017-152198,2017-09-09,First Class,Joy Daniels,Consumer,Toledo,Ohio,East,Office Supplies,Binders,4.86,3,0.7,-3.56
+8755,CA-2017-152198,2017-09-09,First Class,Joy Daniels,Consumer,Toledo,Ohio,East,Office Supplies,Binders,4.86,3,0.7,-3.56
+8770,CA-2016-151148,2016-09-12,Same Day,Philisse Overcash,Home Office,Louisville,Colorado,West,Technology,Phones,,3,0.2,9.18
+8772,CA-2017-115882,2017-09-14,First Class,Dorothy Badders,Corporate,Raleigh,North Carolina,South,Office Supplies,Appliances,942.78,4,0.2,94.28
+8777,CA-2016-102813,2016-07-02,First Class,Erin Ashbrook,Corporate,Huntsville,Texas,Central,Furniture,Chairs,528.43,5,0.3,0.0
+8812,US-2016-140172,2016-03-08,Standard Class,Stephanie Phelps, Corporate ,Jackson,Michigan,Central,Office Supplies,Appliances,207.14,3,0.1,48.33
+8814,CA-2015-127754,2015-07-26,Standard Class,Cyma Kinney,Corporate,Glendale,Arizona,West,Furniture,Chairs,266.35,3,0.2,13.32
+8832,CA-2015-145324,2015-11-15,Standard Class,Duane Huffman,Home Office,Harrisonburg,Virginia,South,Furniture,Furnishings,39.96,2,0.0,14.39
+8836,US-2017-132675,2017-09-24,Standard Class,Karen Ferguson,Home Office,Sandy Springs,Georgia,South,Office Supplies,Art,14.28,4,,3.71
+8850,CA-2015-140718,2015-07-02,First Class,Frank Atkinson,Corporate,Raleigh,North Carolina,SOUTH,Furniture,Furnishings,159.84,10,0.2,45.95
+8888,CA-2014-169642,2014-07-27,Second Class,Barry Blumstein,Corporate,Los Angeles,California,West,Office Supplies,Storage,276.28,2,0.0,0.0
+8890,CA-2016-147256,2016-10-17,Second Class,Frank Carlisle,Home Office,Columbia,Missouri,Central,Technology,Phones,449.97,3,0.0,220.49
+8899,CA-2015-163237,2015-08-07,Second Class,Eudokia Martin,Corporate,Springfield,Virginia,South,Technology,Phones,494.97,3,0.0,148.49
+8913,CA-2017-102610,2017-11-04,Standard Class,Christina Anderson,Consumer,Chattanooga,Tennessee,South,Office Supplies,Binders,3.56,2,0.7,-2.97
+8934,CA-2016-102134,2016-03-14,Standard Class,Sibella Parks,Corporate,Green Bay,Wisconsin,Central,Furniture,Furnishings,16.74,2,0.0,4.35
+8936,CA-2017-130036,2017-08-27,Same Day,Ben Peterman,Corporate,Philadelphia,Pennsylvania,East,Technology,Accessories,1119.89,14,0.2,209.98
+8938,CA-2015-134117,2015-12-17,Second Class,Paul Gonzalez,Consumer,Los Angeles,California,West,Technology,Phones,135.98,2,0.2,17.0
+8939,CA-2015-134117,2015-12-17,Second Class,Paul Gonzalez,Consumer,Los Angeles,California,West,Office Supplies,Art,16.4,5,0.0,7.05
+8941,CA-2014-130918,2014-08-22,,Jeremy Pistek,Consumer,North Miami,Florida,South,Office Supplies,Supplies,7.63,3,0.2,-1.81
+8966,CA-2017-106691,2017-11-06,Standard Class,Christopher Conant,Consumer,Houston,Texas,Central,Office Supplies,Binders,1.25,2,0.8,-1.93
+8983,CA-2016-110898,2016-03-06,Standard Class,Lena Cacioppo,Consumer,Chicago,Illinois,Central,Office Supplies,Binders,1.73,4,0.8,-2.76
+9001,CA-2014-133389,2014-06-22,Same Day,Toby Braunhardt,Consumer,Phoenix,Arizona,WEST,Office Supplies,Binders,8.23,3,0.7,-6.03
+9012,CA-2015-137071,2015-12-20,First Class,Emily Ducich,Home Office,Houston,Texas,Central,Technology,Accessories,100.8,2,0.2,21.42
+9013,CA-2016-121447,2016-02-21,,Erin Ashbrook,Corporate,New York City,New York,East,Furniture,Furnishings,135.8,7,0.0,66.54
+9014,CA-2017-143084,2017-03-18,Standard Class,Barry Pond,Corporate,Los Angeles,California,West,Office Supplies,Art,13.9,5,0.0,3.75
+9045,CA-2017-137463,2017-12-16,Second Class,Kalyca Meade, Corporate ,Sunnyvale,California,West,Office Supplies,Binders,5.98,2,0.2,2.24
+9072,CA-2015-136105,2015-06-12,Standard Class,Sam Zeldin,Home Office,Columbus,Indiana,Central,Office Supplies,Storage,24.56,2,0.0,6.88
+9083,CA-2017-169005,2017-11-02,Standard Class,Barry Gonzalez,Consumer,Springfield,Virginia,South,Office Supplies,Art,5.56,2,,1.45
+9087,CA-2016-143406,2016-09-26,Standard Class,Lisa Ryan,Corporate,Houston,Texas,Central,Office Supplies,Appliances,93.03,2,0.8,-251.19
+9095,US-2015-132836,2015-06-01,Standard Class,Ashley Jarboe,Consumer,Detroit,Michigan,Central,Office Supplies,Binders,,6,0.0,181.66
+9101,CA-2017-152933,2017-10-12,Standard Class,Matthew Grinstein,Home Office,Dallas,Texas,Central,Technology,Accessories,791.88,3,0.2,128.68
+9113,CA-2014-132010,2014-10-13,First Class,Michelle Arnett,Home Office,Richmond,Virginia,South,Office Supplies,Storage,315.2,4,0.0,6.3
+9145,US-2017-166688,2017-05-20,Standard Class,Rick Duston,Consumer,Las Vegas,Nevada,West,Office Supplies,Appliances,64.9,5,0.0,18.82
+9155,CA-2016-132990,2016-08-01,Second Class,Khloe Miller,Consumer,Philadelphia,Pennsylvania,East,Furniture,Furnishings,19.31,2,0.2,3.14
+9179,CA-2016-166618,2016-11-14,Standard Class,Darren Powers,Consumer,New York City,New York,East,Office Supplies,Art,23.65,1,0.0,6.15
+9185,CA-2017-156776,2017-08-07,Standard Class,Jeremy Lonsdale,Consumer,Westminster,California,West,Furniture,Furnishings,51.75,1,0.0,15.53
+9188,US-2015-130512,2015-08-21,Standard Class,Sean Miller, Home Office ,Allentown,Pennsylvania,East,Office Supplies,Supplies,3.49,2,0.2,-0.7
+9217,CA-2017-103765,2017-11-24,Standard Class,Jason Gross,Corporate,Odessa,Texas,Central,Office Supplies,Appliances,13.76,1,0.8,-24.77
+9223,CA-2017-103212,2017-10-13,First Class,Michelle Huthwaite,Consumer,Lafayette,Louisiana,South,Office Supplies,Paper,25.92,4,0.0,12.44
+9319,US-2017-108343,2017-07-20,Standard Class,Anthony Rawles,Corporate,New York City,New York,East,Office Supplies,Paper,13.36,2,0.0,6.41
+9336,CA-2017-110198,2017-05-01,First Class,Arthur Gainer,Consumer,Coral Springs,Florida,South,Office Supplies,Labels,4.61,2,0.2,1.5
+9337,CA-2017-130715,2017-09-16,Standard Class,Craig Yedwab,Corporate,San Francisco,California,West,Office Supplies,Fasteners,17.9,5,0.0,8.77
+9352,CA-2016-159009,2016-09-23,Standard Class,Dave Poirier,Corporate,Seattle,Washington,West,Furniture,Chairs,184.75,3,0.2,-20.78
+9354,CA-2017-148411,2017-09-24,First Class,Rose O'Brian,Consumer,Chicago,Illinois,Central,Office Supplies,Paper,11.42,3,0.2,3.71
+9355,CA-2015-110324,2015-12-01,Standard Class,Matt Abelman,Home Office,,Michigan,Central,Office Supplies,Paper,19.44,3,0.0,9.33
+9357,CA-2015-110324,2015-12-01,Standard Class,Matt Abelman,Home Office,Jackson,Michigan,Central,Office Supplies,Paper,18.54,2,0.0,8.71
+9384,CA-2014-154158,2014-12-23,Second Class,Craig Carreira,Consumer,Tampa,Florida,South,Office Supplies,Storage,83.92,5,0.2,-1.05
+9386,CA-2017-163097,2017-08-27,Standard Class,Sarah Foster,Consumer,Mesa,Arizona,WEST,Furniture,Furnishings,,8,0.2,33.16
+9397,CA-2014-125997,2014-09-20,First Class,Mitch Webber,Consumer,New York City,New York,East,Office Supplies,Labels,75.18,6,0.0,35.33
+9431,CA-2015-166219,2015-08-28,Standard Class,Ben Peterman,Corporate,Dallas,Texas,Central,Furniture,Tables,103.48,1,0.3,-16.26
+9449,US-2016-148957,2016-09-17,Standard Class,Chuck Clark,Home Office,Redmond,Washington,West,Office Supplies,Labels,12.32,4,0.0,5.91
+9470,CA-2017-102925,2017-11-05,Second Class,Christina DeMoss,Consumer,New York City,New York,East,Office Supplies,Paper,110.96,2,0.0,53.26
+9470,CA-2017-102925,2017-11-05,Second Class,Christina DeMoss,Consumer,New York City,New York,East,Office Supplies,Paper,110.96,2,0.0,53.26
+9474,CA-2017-102925,2017-11-05,Second Class,Christina DeMoss,Consumer,New York City,New York,East,Furniture,Furnishings,101.4,5,0.0,38.53
+9496,US-2016-123610,2016-05-12,Standard Class,Vivian Mathis,Consumer,Mission Viejo,California,West,Technology,Accessories,120.0,6,0.0,46.8
+9519,CA-2015-123939,2015-08-24,Second Class,Maurice Satty,Consumer,Bowling Green,Ohio,East,Office Supplies,Storage,435.5,3,0.2,48.99
+9524,CA-2014-169446,2014-12-19,Standard Class,Speros Goranitis,Consumer,Chicago,Illinois,CENTRAL,Office Supplies,Storage,32.59,3,0.2,-7.74
+9531,CA-2017-111759,2017-07-08,Standard Class,Mathew Reese,Home Office,Seattle,Washington,West,Office Supplies,Paper,52.76,2,0.0,24.27
+9576,CA-2015-143147,2015-05-26,Second Class,Pamela Stobb,Consumer,San Antonio,Texas,Central,Furniture,Chairs,105.69,1,,-28.69
+9578,CA-2015-143147,2015-05-26,Second Class,Pamela Stobb,Consumer,San Antonio,Texas,Central,Furniture,Chairs,104.93,5,0.3,-4.5
+9588,US-2017-129203,2017-04-17,Standard Class,Brendan Murry,Corporate,Chicago,Illinois,Central,Office Supplies,Storage,195.14,4,0.2,-43.91
+9590,CA-2014-119172,2014-05-11,Standard Class,Harold Dahlen,Home Office,Chicago,Illinois,Central,Office Supplies,Paper,17.47,3,0.2,5.68
+9641,CA-2014-104563,2014-03-07,Standard Class,Craig Molinari,Corporate,Seattle,Washington,West,Office Supplies,Art,20.65,5,0.0,9.5
+9666,CA-2017-157448,2017-11-16,Standard Class,Lena Creighton,Consumer,Los Angeles,California,West,Furniture,Furnishings,119.94,3,0.0,23.99
+9677,US-2014-120175,2014-11-28,Standard Class,Matthew Clasen,Corporate,Richmond,Indiana,Central,Office Supplies,Envelopes,64.02,6,0.0,29.45
+9682,CA-2017-122770,2017-12-13,Standard Class,Emily Phan,Consumer,San Francisco,California,West,Office Supplies,Labels,8.64,3,0.0,4.23
+9695,CA-2017-130148,2017-09-24,Second Class,Neil Knudson,Home Office,San Francisco,California,West,Office Supplies,Supplies,7.3,2,0.0,2.19
+9726,CA-2017-142293,2017-09-17,First Class,Shahid Collister,Consumer,Boise,Idaho,West,Technology,Accessories,,3,0.0,37.79
+9728,CA-2017-167395,2017-12-02,First Class,Kunst Miller,Consumer,Lowell,Massachusetts,East,Technology,Phones,979.95,5,0.0,284.19
+9788,CA-2017-144491,2017-03-27,Standard Class,Caroline Jumper,Consumer,Houston,Texas,Central,Furniture,Bookcases,1023.33,5,,-30.1
+9842,US-2016-125402,2016-09-25,Standard Class,Dan Lawera,Consumer,Long Beach,California,West,Office Supplies,Art,5.76,2,0.0,1.67
+9843,US-2016-125402,2016-09-25,Standard Class,Dan Lawera,Consumer,Long Beach,California,West,Furniture,Chairs,483.14,4,0.2,60.39
+9860,CA-2017-113278,2017-01-14,Standard Class,Hallie Redmond,Home Office,Richmond,Indiana,Central,Office Supplies,Fasteners,2.52,2,0.0,0.1
+9861,CA-2017-113278,2017-01-14,Standard Class,Hallie Redmond,Home Office,Richmond,Indiana,Central,Technology,Phones,67.8,4,0.0,1.36
+9896,CA-2014-115049,2014-09-26,Standard Class,Michael Moore,Consumer,Chicago,Illinois,CENTRAL,Technology,Accessories,153.82,11,0.2,38.46
+9920,CA-2016-149272,2016-03-15,Standard Class,Muhammed Yedwab,Corporate,Bryan,Texas,Central,Furniture,Chairs,528.43,5,0.3,-143.43
+9933,CA-2015-104948,2015-11-13,Standard Class,Keith Herrera,Consumer,San Bernardino,California,West,Office Supplies,Paper,29.96,7,0.0,13.48
+9938,CA-2016-164889,2016-06-03,Second Class,Christine Phan,Corporate,Los Angeles,California,West,Furniture,Tables,71.09,2,0.2,-1.78
+9946,CA-2014-111157,2014-03-02,Standard Class,Nicole Hansen,Corporate,Philadelphia,Pennsylvania,East,Office Supplies,Paper,3.42,1,0.2,1.07
+9949,CA-2017-121559,2017-06-01,Second Class,Helen Wasserman,Corporate,Indianapolis,Indiana,Central,Office Supplies,Appliances,2405.2,8,0.0,793.72
+9958,US-2014-143287,2014-11-11,Standard Class,Kristina Nunn,Home Office,New Rochelle,New York,East,Office Supplies,Paper,223.92,4,0.0,109.72
+9967,CA-2016-146374,2016-12-05,Second Class,Harold Engle,Corporate,Newark,Delaware,East,Office Supplies,Envelopes,109.69,7,0.0,51.55
+9968,CA-2017-153871,2017-12-11,Standard Class,Richard Bierner,Consumer,Plainfield,New Jersey,East,Office Supplies,Binders,40.2,5,0.0,18.09
+9976,US-2016-103674,2016-12-06,Standard Class,Anne Pryor,Home Office,Los Angeles,California,West,Office Supplies,Paper,13.36,2,0.0,6.41
+9977,US-2016-103674,2016-12-06,Standard Class,Anne Pryor,Home Office,Los Angeles,California,West,Technology,Phones,249.58,2,0.2,31.2
+9978,US-2016-103674,2016-12-06,Standard Class,Anne Pryor,Home Office,Los Angeles,California,West,Office Supplies,Fasteners,13.86,7,0.0,0.0
